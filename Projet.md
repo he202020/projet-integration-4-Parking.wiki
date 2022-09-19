@@ -2,7 +2,7 @@
 
 Ce projet vise à développer une application pour téléphone qui indique à son utilisateur les places de parking libres les plus proches. Dans le cadre de ce prototype nous allons nous limiter à un certain nombre de parking dans Louvain-la-Neuve. 
 
-Cette application requiert la géolocalisation sur le téléphone.
+Cette application nécessitera une infrastructure sur les parkings et c'est pourquoi ils se limitera à un seul, voir deux parkings.
 
 ## Schéma
 ![projet intgration maquette](https://user-images.githubusercontent.com/99193770/191045064-84059899-9d4e-49c4-a0d0-2408933279ad.PNG)
