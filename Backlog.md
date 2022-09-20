@@ -22,6 +22,8 @@ En tant qu'utilisateur, j'aimerais savoir le nombre de places libres restantes a
 En tant qu'utilisateur je souhaite avoir une liste des parkings afin de savoir ceux qui ont au moins une place de libre et ceux qui sont complets.
 
 En tant qu'utilisateur, je souhaite savoir la distance qui me sépare de chaque parking, et le temps qu'il me faut en voiture pour me déplacer jusque chacun d'eux afin de connaitre mon heure d'arrivée.
+
+
  
 
 
