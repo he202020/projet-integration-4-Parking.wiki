@@ -23,7 +23,7 @@ En tant qu'utilisateur je souhaite avoir une liste des parkings afin de savoir c
 
 En tant qu'utilisateur, je souhaite savoir la distance qui me sépare de chaque parking, et le temps qu'il me faut en voiture pour me déplacer jusque chacun d'eux afin de connaitre mon heure d'arrivée.
 
-
+En tant qu'utilisateur, je souhaite connaitre les tendances d'utilisation des parkings afin de pouvoir prévoir mes déplacements
  
 
 
