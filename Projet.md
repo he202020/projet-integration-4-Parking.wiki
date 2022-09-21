@@ -4,9 +4,10 @@ Ce projet vise à développer une application pour téléphone qui indique à so
 
 Pour des soucis de simplicité et de réalisme financier, le système de comptage des voitures se fera à l'entrée des parkings, un mécanisme sera installé et comptera les voitures qui sont passées dans un sens et celles passées dans un autre sens. 
 Dans le cadre de ce prototype nous allons nous limiter à un certain nombre de parking dans Louvain-la-Neuve car l'implémentation nécessite une infrastructure sur les parkings et c'est pourquoi nous nous limiterons dans un premier temps à un seul, voir deux parkings.
+Certains parkings UCLouvain de Louvain la neuve offrent un environnement favorable à cette implémentation. Ils ont souvent un nombre fini d'entrées et sorties, ont des périodes de grandes affluences et sont souvent remplis. De plus, les utilisateurs ont souvent besoin d'une place de parking assez rapidement et proche d'un endroit précis.
 
 # Schéma
-![projet intgration maquette](https://user-images.githubusercontent.com/99193770/191045064-84059899-9d4e-49c4-a0d0-2408933279ad.PNG)
+![projet intégration maquette](https://user-images.githubusercontent.com/99193770/191045064-84059899-9d4e-49c4-a0d0-2408933279ad.PNG)
 
 # Objectifs et valeur ajoutée : 
 ## Objectifs : 
