@@ -4,12 +4,8 @@ Ce projet vise à développer une application pour téléphone qui indique à so
 
 Cette application nécessitera une infrastructure sur les parkings et c'est pourquoi ils se limitera à un seul, voir deux parkings.
 
-## Schéma
+# Schéma
 ![projet intgration maquette](https://user-images.githubusercontent.com/99193770/191045064-84059899-9d4e-49c4-a0d0-2408933279ad.PNG)
-
-# Description textuelle permettant de BIEN comprendre l'objectif du projet
-# (suite). Maquettes ou schémas en support
-
 
 # Objectifs et valeur ajoutée : 
 ## Objectifs : 
