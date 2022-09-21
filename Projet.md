@@ -3,9 +3,7 @@
 Ce projet vise à développer une application pour téléphone qui indique à son utilisateur les places de parking libres les plus proches. Les utilisateurs de l'application auront une liste de parkings proches de lui avec la distance en voiture indiquée. En plus de cela, un code couleur sera proposé afin de voir la tendance d'utilisation du parking en temps réel. 
 
 Pour des soucis de simplicité et de réalisme financier, le système de comptage des voitures se fera à l'entrée des parkings, un mécanisme sera installé et comptera les voitures qui sont passées dans un sens et celles passées dans un autre sens. 
-Dans le cadre de ce prototype nous allons nous limiter à un certain nombre de parking dans Louvain-la-Neuve. 
-
-Cette application nécessitera une infrastructure sur les parkings et c'est pourquoi ils se limitera à un seul, voir deux parkings.
+Dans le cadre de ce prototype nous allons nous limiter à un certain nombre de parking dans Louvain-la-Neuve car l'implémentation nécessite une infrastructure sur les parkings et c'est pourquoi nous nous limiterons dans un premier temps à un seul, voir deux parkings.
 
 # Schéma
 ![projet intgration maquette](https://user-images.githubusercontent.com/99193770/191045064-84059899-9d4e-49c4-a0d0-2408933279ad.PNG)
