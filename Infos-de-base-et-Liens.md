@@ -4,9 +4,9 @@ Projet de gestionnaire de parkings :
 
 | Nom Prénom | Identifiant github | Lien vers la US |
 | ------------- | ------------- | ------------- |
-| Vanderhulst Pauline  | Content Cell  | Content Cell  |
-| Geurts Ines  | Content Cell  | Content Cell  |
-| geonet Antoine  | Content Cell  | Content Cell  |
+| Vanderhulst Pauline  | Pauline02102  | Content Cell  |
+| Geurts Ines  | geurtsines | Content Cell  |
+| geonet Antoine  | he202020  | Content Cell  |
 | Libon Noé  | Content Cell  | Content Cell  |
 | Hacquin Sébastian  | Content Cell  | Content Cell  |
 | Misson Oscar  | MissonO  | Content Cell  |
