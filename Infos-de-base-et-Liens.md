@@ -1,5 +1,17 @@
 ## Membres du groupe + nom du projet + idée du projet
 
+Projet de gestionnaire de parkings : 
+
+| Nom Prénom | Identifiant github | Lien vers la US |
+| ------------- | ------------- | ------------- |
+| Vanderhulst Pauline  | Content Cell  | Content Cell  |
+| Geurts Ines  | Content Cell  | Content Cell  |
+| geonet Antoine  | Content Cell  | Content Cell  |
+| Libon Noé  | Content Cell  | Content Cell  |
+| Hacquin Sébastian  | Content Cell  | Content Cell  |
+| Misson Oscar  | MissonO  | Content Cell  |
+
+
 ## Lien vers le résumé des activités
 
 ## Lien vers l'application
@@ -7,6 +19,10 @@
 ## Lien vers le gestionnaire de sources
 
 ## Lien vers le gestionnaire de tâches
+
+Nous avons choisi github Projects pour gérer les tâches que nous devons réaliser pour chaque sprint, notre choix à été pour ce gestionnaire car il nous permet de n'avoir qu'un seul site qui rassemble nos tâches et notre code.
+
+https://github.com/users/he202020/projects/1
 
 ## Lien vers le gestionnaire de temps
 
