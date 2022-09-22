@@ -25,5 +25,5 @@ En tant qu'utilisateur, je souhaite savoir la distance qui me sépare de chaque 
 
 En tant qu'utilisateur, je souhaite connaitre les tendances d'utilisation des parkings afin de pouvoir prévoir mes déplacements
  
-En tant qu'utilisateur, je souhaite connaitre les conditions de paiements de chaque parking (gratuit, payant, vignette, ...) afin de savoir comment j'y accède 
+En tant qu'utilisateur, je souhaite connaitre les conditions de paiements de chaque parking (gratuit, payant, vignette, ...) afin de savoir comment j'y accède.
 
