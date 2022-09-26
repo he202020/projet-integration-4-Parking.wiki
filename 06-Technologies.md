@@ -3,13 +3,13 @@ Pour chaque technologie utilisée, la citer, expliquer son intérêt, justifier 
 (et expliquer les alternative envisageables si pertinent)
 Par exemple: backend, frontend, db, techno intégrée, etc, etc…
 
-Nous allons utiliser ReactNative car c'est un framework d'applications mobiles open source.
+Nous allons utiliser **ReactNative **car c'est un framework d'applications mobiles open source.
 Il est très pratique car il est utilisé pour développer des applications pour Android ainsi que  iOS avec une base unique de code.
 
 
-** Python librairie opencv ** permet de faire des tâches de traitement d'images et de vision par ordinateur. Python librairie opencv nous offre un grand éventail de fonctionnalités, comme la détection d'objets ainsi que la reconnaissance de visages et le suivi.
+**Python librairie opencv** permet de faire des tâches de traitement d'images et de vision par ordinateur. Python librairie opencv nous offre un grand éventail de fonctionnalités, comme la détection d'objets ainsi que la reconnaissance de visages et le suivi.
 
-MongoDB a de nombreux avantages tel que sa capacité à gérer des systèmes de données complexes ce qui nous facilite beaucoup notre développement de notre application qui gèrent des données. 
+**MongoDB **MongoDB a de nombreux avantages tel que sa capacité à gérer des systèmes de données complexes ce qui nous facilite beaucoup notre développement de notre application qui gèrent des données. 
 
 Voici quelques- uns de ses avantages : 
 1) Une orientation documents
