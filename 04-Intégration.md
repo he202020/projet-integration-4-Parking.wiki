@@ -12,8 +12,7 @@ De plus, pour le backend, nous souhaitons travailler en python et ses libraires 
 
 ## Analyse de sécurité et contres mesures had-hoc
 
-## Méthodologie de validation structurée et souci qualitatif important (TDD,
-documentation, code propre, mode d’emploi clair et précis, ...)
+## Méthodologie de validation structurée et souci qualitatif important (TDD, documentation, code propre, mode d’emploi clair et précis, ...)
 
 ## Traitement de signal
 
