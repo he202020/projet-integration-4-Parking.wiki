@@ -7,7 +7,9 @@ Dans le cadre de ce prototype nous allons nous limiter à un certain nombre de p
 Certains parkings UCLouvain de Louvain la neuve offrent un environnement favorable à cette implémentation. Ils ont souvent un nombre fini d'entrées et sorties, ont des périodes de grandes affluences et sont souvent remplis. De plus, les utilisateurs ont souvent besoin d'une place de parking assez rapidement et proche d'un endroit précis.
 
 # Schéma
-![projet intégration maquette](https://user-images.githubusercontent.com/99193770/191045064-84059899-9d4e-49c4-a0d0-2408933279ad.PNG)
+![projet intgration maquette](https://user-images.githubusercontent.com/99193770/192212757-23765af9-5c95-4127-9cc9-43f9ddba4549.PNG)
+
+
 
 # Objectifs et valeur ajoutée : 
 ## Objectifs : 
