@@ -1,5 +1,8 @@
 
 * A. Liste et description des différents types d'utilisateurs
+
+Il n'y a pas de différenciation entre les utilisateurs, tous sont client de l'application et ont accès aux mêmes données. 
+
 * B. Liste ordonnées par ordre de priorité de toutes les User stories imaginées
 
 1) En tant qu’utilisateur, je souhaite voir une liste des parkings de Louvain-la-Neuve afin de faire mon choix.
