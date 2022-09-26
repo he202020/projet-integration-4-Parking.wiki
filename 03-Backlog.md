@@ -4,13 +4,11 @@
 
 1) En tant qu’utilisateur, je souhaite voir une liste des parkings de Louvain-la-Neuve afin de faire mon choix.
 
-
-2) En tant qu'utilisateur je souhaite avoir une liste des parkings afin de savoir ceux qui ont au moins une place de libre et ceux qui sont complets.
-
+2) En tant qu’utilisateur, je souhaite voir la distance qui me sépare d’un parking afin de faire mon choix et afin de connaitre mon heure d'arrivée..
 
 3) En tant qu’utilisateur, je souhaite voir l’adresse de chaque parking afin de savoir où je vais garer ma voiture.
 
-4) En tant qu’utilisateur, je souhaite voir la distance qui me sépare d’un parking afin de faire mon choix et afin de connaitre mon heure d'arrivée..
+4) En tant qu'utilisateur je souhaite avoir une liste des parkings afin de savoir ceux qui ont au moins une place de libre et ceux qui sont complets.
 
 5) En tant qu’utilisateur, je souhaite pouvoir filtrer les parkings pour afficher uniquement ceux où il reste des places afin de ne pas m’attarder inutilement sur de parkings complets.
 
