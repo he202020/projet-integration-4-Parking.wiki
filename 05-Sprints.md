@@ -1,7 +1,7 @@
 
 Pour CHAQUE sprint,
 --
-Chacun des aspects ci-dessous doivebt être traités,
+Chacun des aspects ci-dessous doivent être traités,
 en indiquant le NOM de l'étudiant RESPONSABLE qui prend les notes et écrit le rapport.
 ainsi que les rôles joués pas chacun (Scrum master, Product Owner, …)
 (5 * 4 = 20 points à traiter, chaque étudiant doit être responsable au minimum 3 fois,  de 3 aspects différents.)
