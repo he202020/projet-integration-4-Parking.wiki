@@ -24,3 +24,5 @@ Il n'y a pas de différenciation entre les utilisateurs, tous sont client de l'a
 9) En tant qu'utilisateur, je souhaite recevoir une notification lorsque le parking est complet afin de choisir un nouveau parking libre dans les plus brefs délai.
 
 10) En tant qu'utilisateur, je souhaite recevoir une notification lorsqu'un parking plus proche se libère d'une place (alors qu'il était complet) afin de gagner du temps.
+
+11) En tant que super user (RH), je souhaite connaitre les utilisateurs entrant sortant afin d'utiliser l'outil en mode monitoring.
