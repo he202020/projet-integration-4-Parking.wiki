@@ -32,3 +32,5 @@ Il n'y a pas de différenciation entre les utilisateurs, tous sont client de l'a
 13) En tant qu'utilisateur, je souhaite connaître les heures d'affluences à chaque jour de la semaine afin de connaître les tranches horaire où j'ai le plus de chance de trouver une place.
 
 14) En tant qu'utilisateur et aministrateur, je souhaite que mes données soient protégées afin de respecter les normes RGPD.
+
+15) En tant qu'utilisateur je souhaite réserver une place afin d'être sûr de pouvoir me parquer.
