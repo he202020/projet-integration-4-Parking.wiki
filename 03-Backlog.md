@@ -20,22 +20,3 @@ Il n'y a pas de différenciation entre les utilisateurs, tous sont client de l'a
 7) En tant qu'utilisateur, je souhaite connaitre les tendances d'utilisation des parkings afin de pouvoir prévoir mes déplacements
  
 8) En tant qu'utilisateur, je souhaite connaitre les conditions de paiements de chaque parking (gratuit, payant, vignette, ...) afin de savoir comment j'y accède.
-
-## US1 : Nombre de places
-En tant qu'utilisateur, je souhaite connaître le nombre de places de parking libres à l'Ephec, afin de gagner du temps.
-
-### VALEUR D'IMPORTANCE
-10/10, car c'est l'idée principale du projet.
-
-### DESCRIPTION
-Sur l'application, se trouve un bouton **Visualiser les places libres** qui m'indique le nombre de places restantes.
-
-### CRITERES D'ACCEPTATION
-* Connaitre le nombre de places libres
-* Pouvoir visualiser où elle se trouve dans le parking
-
-### TACHES TECHNIQUES
-* Mettre à disposition un bouton nous renvoyant vers le nombre de places libres ainsi que leurs endroits respectifs dans le parking
-
-### TEMPS ESTIME
-**10h**
