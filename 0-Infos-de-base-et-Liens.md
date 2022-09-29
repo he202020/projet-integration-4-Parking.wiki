@@ -6,7 +6,7 @@ Projet de gestionnaire de parkings :
 | ------------- | ------------- | ------------- |
 | Vanderhulst Pauline  | Pauline02102  | Content Cell  |
 | Holsters Morgan  | MorganHolsters | Content Cell  |
-| geonet Antoine  | he202020  | Content Cell  |
+| Geonet Antoine  | he202020  | Content Cell  |
 | Libon Noé  | NoeLibon  | Content Cell  |
 | Hacquin Sébastian  | SebastianHac  | Content Cell  |
 | Misson Oscar  | MissonO  | Content Cell  |
