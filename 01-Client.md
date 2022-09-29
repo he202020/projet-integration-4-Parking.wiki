@@ -6,6 +6,8 @@ Nous devons encore contacter le client afin de lui faire une proposition.
 
 ## Description des utilisateurs cibles
 
+Nous souhaitons développer une solution
+
 Dans un premier temps, les utilisateurs cibles seront les étudiants et professeurs de l'établissement vu que le parking intégré dans le système est celui du bâtiment.
 
 Si l'application se développe, il sera possible d'élargir la liste des utilisateurs cibles et cibler tous les utilisateurs de voiture, d'une ville et puis de plusieurs.
