@@ -26,3 +26,7 @@ Il n'y a pas de différenciation entre les utilisateurs, tous sont client de l'a
 10) En tant qu'utilisateur, je souhaite recevoir une notification lorsqu'un parking plus proche se libère d'une place (alors qu'il était complet) afin de gagner du temps.
 
 11) En tant que super user (RH), je souhaite connaitre les utilisateurs entrant sortant afin d'utiliser l'outil en mode monitoring.
+
+12) En tant que super user (RH), je souhaite pouvoir ajouter/retirer manuellement les plaques d'immatriculations afin de réguler les entrées.
+
+13) En tant qu'utilisateur, je souhaite connaître les heures d'affluences à chaque jour de la semaine afin de connaître les tranches horaire où j'ai le plus de chance de trouver une place.
