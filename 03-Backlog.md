@@ -20,3 +20,7 @@ Il n'y a pas de différenciation entre les utilisateurs, tous sont client de l'a
 7) En tant qu'utilisateur, je souhaite connaitre les tendances d'utilisation des parkings afin de pouvoir prévoir mes déplacements
  
 8) En tant qu'utilisateur, je souhaite connaitre les conditions de paiements de chaque parking (gratuit, payant, vignette, ...) afin de savoir comment j'y accède.
+
+9) En tant qu'utilisateur, je souhaite recevoir une notification lorsque le parking est complet afin de choisir un nouveau parking libre dans les plus brefs délai.
+
+10) En tant qu'utilisateur, je souhaite recevoir une notification lorsqu'un parking plus proche se libère d'une place (alors qu'il était complet) afin de gagner du temps.
