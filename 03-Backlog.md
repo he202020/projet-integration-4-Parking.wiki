@@ -5,7 +5,7 @@ Il n'y a pas de différenciation entre les utilisateurs, tous sont client de l'a
 
 * B. Liste ordonnées par ordre de priorité de toutes les User stories imaginées
 
-1) En tant qu’utilisateur, je souhaite voir une liste des parkings de Louvain-la-Neuve afin de faire mon choix.
+1) En tant qu’utilisateur, je souhaite voir une liste des parkings des entreprises partenaires afin de faire mon choix.
 
 2) En tant qu’utilisateur, je souhaite voir la distance qui me sépare d’un parking afin de faire mon choix et afin de connaitre mon heure d'arrivée.
 
