@@ -7,11 +7,11 @@ Il n'y a pas de différenciation entre les utilisateurs, tous sont client de l'a
 
 1) En tant qu’utilisateur, je souhaite voir une liste des parkings de Louvain-la-Neuve afin de faire mon choix.
 
-2) En tant qu’utilisateur, je souhaite voir la distance qui me sépare d’un parking afin de faire mon choix et afin de connaitre mon heure d'arrivée..
+2) En tant qu’utilisateur, je souhaite voir la distance qui me sépare d’un parking afin de faire mon choix et afin de connaitre mon heure d'arrivée.
 
 3) En tant qu’utilisateur, je souhaite voir l’adresse de chaque parking afin de savoir où je vais garer ma voiture.
 
-4) En tant qu'utilisateur je souhaite avoir une liste des parkings afin de savoir ceux qui ont au moins une place de libre et ceux qui sont complets.
+4) En tant qu'utilisateur, je souhaite avoir une liste des parkings afin de savoir ceux qui ont au moins une place de libre et ceux qui sont complets.
 
 5) En tant qu’utilisateur, je souhaite pouvoir filtrer les parkings pour afficher uniquement ceux où il reste des places afin de ne pas m’attarder inutilement sur de parkings complets.
 
@@ -30,3 +30,5 @@ Il n'y a pas de différenciation entre les utilisateurs, tous sont client de l'a
 12) En tant que super user (RH), je souhaite pouvoir ajouter/retirer manuellement les plaques d'immatriculations afin de réguler les entrées.
 
 13) En tant qu'utilisateur, je souhaite connaître les heures d'affluences à chaque jour de la semaine afin de connaître les tranches horaire où j'ai le plus de chance de trouver une place.
+
+14) En tant qu'utilisateur et aministrateur, je souhaite que mes données soient protégées afin de respecter les normes RGPD.
