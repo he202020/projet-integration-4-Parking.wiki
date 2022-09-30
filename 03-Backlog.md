@@ -9,7 +9,7 @@ Il n'y a pas de différenciation entre les utilisateurs, tous sont client de l'a
 
 2) En tant qu’utilisateur, je souhaite voir la distance qui me sépare d’un parking afin de faire mon choix et afin de connaitre mon heure d'arrivée.
 
-3) En tant qu’utilisateur, je souhaite voir l’adresse de chaque parking afin de savoir où je vais garer ma voiture.
+3) En tant qu’utilisateur, je souhaite voir l’adresse de chaque parking afin de savoir où je vais garer ma voiture. [Oscar]
 
 4) En tant qu'utilisateur, je souhaite avoir une liste des parkings afin de savoir ceux qui ont au moins une place de libre et ceux qui sont complets.
 
@@ -19,7 +19,7 @@ Il n'y a pas de différenciation entre les utilisateurs, tous sont client de l'a
 
 7) En tant qu'utilisateur, je souhaite connaitre les tendances d'utilisation des parkings afin de pouvoir prévoir mes déplacements
  
-8) En tant qu'utilisateur, je souhaite connaitre les conditions de paiements de chaque parking (gratuit, payant, vignette, ...) afin de savoir comment j'y accède.
+8) En tant qu'utilisateur, je souhaite connaitre les conditions de paiements de chaque parking (gratuit, payant, vignette, …) afin de savoir comment j'y accède.
 
 9) En tant qu'utilisateur, je souhaite recevoir une notification lorsque le parking est complet afin de choisir un nouveau parking libre dans les plus brefs délai.
 
@@ -33,4 +33,4 @@ Il n'y a pas de différenciation entre les utilisateurs, tous sont client de l'a
 
 14) En tant qu'utilisateur et administrateur, je souhaite que mes données soient protégées afin de respecter les normes RGPD.
 
-15) En tant qu'utilisateur je souhaite réserver une place afin d'être sûr de pouvoir me parquer.
+15) En tant qu'utilisateur je souhaite réserver une place afin d'être sûr de pouvoir me parquer. [Oscar]
