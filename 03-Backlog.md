@@ -7,11 +7,11 @@ Il n'y a pas de différenciation entre les utilisateurs, tous sont client de l'a
 
 1) En tant qu’utilisateur, je souhaite voir une liste des parkings des entreprises partenaires afin de faire mon choix. [Pauline]
 
-2) En tant qu’utilisateur, je souhaite voir la distance qui me sépare d’un parking afin de faire mon choix et afin de connaitre mon heure d'arrivée.
+2) En tant qu’utilisateur, je souhaite voir la distance qui me sépare d’un parking afin de faire mon choix et afin de connaitre mon heure d'arrivée. [Antoine]
 
 3) En tant qu’utilisateur, je souhaite voir l’adresse de chaque parking afin de savoir où je vais garer ma voiture. [Oscar]
 
-4) En tant qu'utilisateur, je souhaite avoir une liste des parkings afin de savoir ceux qui ont au moins une place de libre et ceux qui sont complets.
+4) En tant qu'utilisateur, je souhaite avoir une liste des parkings afin de savoir ceux qui ont au moins une place de libre et ceux qui sont complets. [Antoine]
 
 5) En tant qu’utilisateur, je souhaite pouvoir filtrer les parkings pour afficher uniquement ceux où il reste des places afin de ne pas m’attarder inutilement sur de parkings complets. [Pauline]
 
