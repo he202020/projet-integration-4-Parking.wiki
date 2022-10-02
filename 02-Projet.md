@@ -1,6 +1,6 @@
 # Description du projet
 
-Ce projet vise à développer une application pour téléphone qui indique à son utilisateur les places de parking libres les plus proches. Les utilisateurs de l'application auront une liste de parkings proches de lui avec la distance en voiture indiquée. En plus de cela, un code couleur sera proposé afin de voir la tendance d'utilisation du parking en temps réel. 
+Ce projet vise à développer une application mobile qui indique à son utilisateur les places de parking libres les plus proches. Les utilisateurs de l'application auront une liste de parkings proches de lui avec la distance en voiture indiquée. En plus de cela, un code couleur sera proposé afin de voir la tendance d'utilisation du parking en temps réel. 
 
 Pour des soucis de simplicité et de réalisme financier, le système de comptage des voitures se fera à l'entrée des parkings, un mécanisme sera installé et comptera les voitures qui sont passées dans un sens et celles passées dans un autre sens. 
 Dans le cadre de ce prototype nous allons nous limiter à un certain nombre de parking dans Louvain-la-Neuve car l'implémentation nécessite une infrastructure sur les parkings et c'est pourquoi nous nous limiterons dans un premier temps à un seul, voir deux parkings.
@@ -14,13 +14,13 @@ Certains parkings UCLouvain de Louvain la neuve offrent un environnement favorab
 # Objectifs et valeur ajoutée : 
 ## Objectifs : 
 
-L'objectif principal de cette application mobile est de facilité l'accès aux parkings disponibles sur le site de Louvain la neuve. L'application affichera les parkings proches de la position de l'utilisateur ainsi que leur disponibilité. Il pourra alors choisir le parking qui lui conviendra le mieux et aura un parcours gps le dirigeant vers celui-ci.
+L'objectif principal de cette application mobile est de faciliter l'accès aux parkings disponibles sur le site de Louvain la neuve. L'application affichera les parkings proches de la position de l'utilisateur ainsi que leur disponibilité. Il pourra alors choisir le parking qui lui conviendra le mieux et aura un parcours gps le dirigeant vers celui-ci.
 
 Cela permettra de diminuer le temps de recherche des utilisateurs d'une place de parking ainsi que les différents trajets pour trouver une place.
 
 ## Valeur ajoutée : 
 
-Pour un utilisateur de l'application, l'application offrira un gain de temps qui est souvent perdu pendant la recherche d'une place de parking. Il économisera de précieuses minutes, de l'essence  et réduira le stress de trouver une place.
+Pour l'utilisateur de l'application, cela lui offrira un gain de temps évitant ainsi le temps perdu pour la recherche d'une place de parking. Il économisera de précieuses minutes, de l'essence  et réduira le stress de trouver une place.
 
 # Liste des contraintes (techniques, financières, technologiques, utilisateurs, …)
 
