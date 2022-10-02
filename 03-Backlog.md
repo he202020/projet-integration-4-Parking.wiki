@@ -17,17 +17,17 @@ Il n'y a pas de différenciation entre les utilisateurs, tous sont client de l'a
 
 6) En tant qu'utilisateur, j'aimerais savoir le nombre de places libres restantes au sein de chaque parking afin d'obtenir un ratio places libres/total des places, m'indiquant la disponibilité générale de chacun. [Noé]
 
-7) En tant qu'utilisateur, je souhaite connaitre les tendances d'utilisation des parkings afin de pouvoir prévoir mes déplacements
+7) En tant qu'utilisateur, je souhaite connaitre les tendances d'utilisation des parkings afin de pouvoir prévoir mes déplacements [Serge]
  
-8) En tant qu'utilisateur, je souhaite connaitre les conditions de paiements de chaque parking (gratuit, payant, vignette, …) afin de savoir comment j'y accède.
+8) En tant qu'utilisateur, je souhaite connaitre les conditions de paiements de chaque parking (gratuit, payant, vignette, …). [Serge]
 
 9) En tant qu'utilisateur, je souhaite recevoir une notification lorsque le parking est complet afin de choisir un nouveau parking libre dans les plus brefs délai. [Noé]
 
 10) En tant qu'utilisateur, je souhaite recevoir une notification lorsqu'un parking plus proche se libère d'une place (alors qu'il était complet) afin de gagner du temps. [Noé]
 
-11) En tant que super user (RH), je souhaite connaitre les utilisateurs entrant sortant afin d'utiliser l'outil en mode monitoring.
+11) En tant que super user (RH), je souhaite connaitre les utilisateurs entrants et  sortants afin d'utiliser l'outil en mode monitoring.
 
-12) En tant que super user (RH), je souhaite pouvoir ajouter/retirer manuellement les plaques d'immatriculations afin de réguler les entrées.
+12) En tant que super user (RH), je souhaite pouvoir ajouter/retirer manuellement les plaques d'immatriculations afin de réguler les entrées.[Serge]
 
 13) En tant qu'utilisateur, je souhaite connaître les heures d'affluences à chaque jour de la semaine afin de connaître les tranches horaire où j'ai le plus de chance de trouver une place.
 
