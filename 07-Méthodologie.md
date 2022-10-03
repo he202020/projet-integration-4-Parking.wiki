@@ -16,7 +16,7 @@ Nous utiliserons Git Projects. Nous avons listé toute les user stories devant �
 ## Organisation du code
 
 ## Bonnes pratiques
-## Gestion de temps
+### Gestion de temps
 En termes de gestion de temps, nous avons mis en place un Clockify. Cela nous permettra de quantifier le temps passé sur chaque US afin de mieux jauger les temps que les US futurs prendront, et de ce fait mieux planifier les sprints.
 
 
