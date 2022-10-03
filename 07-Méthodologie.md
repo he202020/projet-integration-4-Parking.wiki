@@ -13,5 +13,10 @@ Nous instaurerons des review de pull roquets (une personne doit approuver). Nous
 
 Nous utiliserons Git Projects. Nous avons listé toute les user stories devant être réalisées dans une colonne "Tâches" que nous déplaçons dans la colonne "En cours" lorsque nous commençons l’user story. Une fois l’user story terminer la tâche est déplacée ans dans la colonne "Terminé". Chaque US auront une personne attitrée. Cette personne sera responsable des US. Si plusieurs personnes travaillent sur des US, plusieurs noms seront attribués. 
 
+## Organisation du code
+
+## Bonnes pratiques
 ## Gestion de temps
 En termes de gestion de temps, nous avons mis en place un Clockify. Cela nous permettra de quantifier le temps passé sur chaque US afin de mieux jauger les temps que les US futurs prendront, et de ce fait mieux planifier les sprints.
+
+
