@@ -49,7 +49,7 @@ Dans la liste des parkings disponibles via l'application, l'utilisateur pourra c
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+* La liste des parkings doit être accessible
 
 ## Utilisation de l'API
 
@@ -61,13 +61,13 @@ Dans la liste des parkings disponibles via l'application, l'utilisateur pourra c
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+La DB sera lue pour pouvoir afficher les adresses des parkings.
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
-... 
+- Dans la db, ajouter un champ d'adresse de parking
+- Créer le frontend pour afficher les adresses
+- Faire le backend et lier 
 
 * Estimation du temps de réalisation : 
 * Estimation de la complexité :
