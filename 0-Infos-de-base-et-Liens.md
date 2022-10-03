@@ -10,7 +10,7 @@ Projet de gestionnaire de parkings :
 | Libon Noé  | NoeLibon  | Content Cell  |
 | Hacquin Sébastian  | SebastianHac  | Content Cell  |
 | Misson Oscar  | MissonO  | Content Cell  |
-|KOUVAHE  Serge|kouvahe81|Content Cell|
+|KOUVAHE  Serge|kouvahe81|[US 7](https://github.com/he202020/projet-integration-4-Parking/wiki/US-07)|
 
 ## Lien vers le résumé des activités
 
