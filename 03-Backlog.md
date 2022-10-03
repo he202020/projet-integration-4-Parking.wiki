@@ -29,7 +29,7 @@ Il n'y a pas de différenciation entre les utilisateurs, tous sont client de l'a
 
 12) En tant que super user (RH), je souhaite pouvoir ajouter/retirer manuellement les plaques d'immatriculations afin de réguler les entrées.[Serge]
 
-13) En tant qu'utilisateur, je souhaite connaître les heures d'affluences à chaque jour de la semaine afin de connaître les tranches horaire où j'ai le plus de chance de trouver une place.
+13) En tant qu'utilisateur, je souhaite connaître les heures d'affluences à chaque jour de la semaine afin de connaître les tranches horaire où j'ai le plus de chance de trouver une place. [Sébastian]
 
 14) En tant qu'utilisateur et administrateur, je souhaite que mes données soient protégées afin de respecter les normes RGPD. [Morgan]
 
