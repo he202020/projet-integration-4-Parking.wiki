@@ -25,12 +25,12 @@ Il n'y a pas de différenciation entre les utilisateurs, tous sont client de l'a
 
 10) En tant qu'utilisateur, je souhaite recevoir une notification lorsqu'un parking plus proche se libère d'une place (alors qu'il était complet) afin de gagner du temps. [Noé]
 
-11) En tant que super user (RH), je souhaite connaitre les utilisateurs entrants et  sortants afin d'utiliser l'outil en mode monitoring.
+11) En tant que super user (RH), je souhaite connaitre les utilisateurs entrants et  sortants afin d'utiliser l'outil en mode monitoring. [Morgan]
 
 12) En tant que super user (RH), je souhaite pouvoir ajouter/retirer manuellement les plaques d'immatriculations afin de réguler les entrées.[Serge]
 
 13) En tant qu'utilisateur, je souhaite connaître les heures d'affluences à chaque jour de la semaine afin de connaître les tranches horaire où j'ai le plus de chance de trouver une place.
 
-14) En tant qu'utilisateur et administrateur, je souhaite que mes données soient protégées afin de respecter les normes RGPD.
+14) En tant qu'utilisateur et administrateur, je souhaite que mes données soient protégées afin de respecter les normes RGPD. [Morgan]
 
 15) En tant qu'utilisateur je souhaite réserver une place afin d'être sûr de pouvoir me parquer. [Oscar]
