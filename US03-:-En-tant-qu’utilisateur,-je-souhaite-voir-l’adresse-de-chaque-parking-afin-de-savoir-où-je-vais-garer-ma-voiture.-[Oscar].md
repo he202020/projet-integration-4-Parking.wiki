@@ -39,10 +39,10 @@ Dans la liste des parkings disponibles via l'application, l'utilisateur pourra c
 
 ## Maquettes
 
-* Affichage des parkings
-![image](https://user-images.githubusercontent.com/75579209/193518365-0a94bd22-12d3-4aca-8323-06cff6a05f30.png)
+* Affichage des parkings  
+![image](https://user-images.githubusercontent.com/75579209/193518365-0a94bd22-12d3-4aca-8323-06cff6a05f30.png)  
 
-* Affichage de l'adresse du parking
+* Affichage de l'adresse du parking  
 ![image](https://user-images.githubusercontent.com/75579209/193518217-78c93287-13c3-4512-9332-7f5485f383aa.png)
 
 # Dépendances techniques
