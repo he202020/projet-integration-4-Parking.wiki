@@ -17,7 +17,7 @@ Nous choisissons aussi d’opérer sur les parkings privés qui ont une unique e
 
 ## Avantages
 
-Nous sommes conscients que l’idée en elle-même n’est pas novatrice. Nous proposons cependant une solution plus complète que nos concurrents : 
+Nous sommes conscients que l’idée en elle-même n’est pas novatrice. Nous proposons cependant une solution plus complète que nos "concurrents" : 
 
 ### Polly
 
