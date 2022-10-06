@@ -34,3 +34,9 @@ Il n'y a pas de différenciation entre les utilisateurs, tous sont client de l'a
 14) En tant qu'utilisateur et administrateur, je souhaite que mes données soient protégées afin de respecter les normes RGPD. [Morgan]
 
 15) En tant qu'utilisateur je souhaite réserver une place afin d'être sûr de pouvoir me parquer. [Oscar]
+
+16) En tant qu'utilisateur, je souhaite pouvoir mettre des parkings en favoris, afin de pouvoir les retrouver plus facilement
+
+17) En tant qu'utilisateur, je souhaite avoir l'option d'entrer une adresse pour trouver un parking, afin de trouver le parking libre le plus proche de ma destination
+
+18) En tant qu'administrateur, je souhaite que l'application indique la capacité du parking, afin d'informer les utilisateurs des parkings divers
