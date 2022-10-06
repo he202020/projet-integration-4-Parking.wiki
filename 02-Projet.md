@@ -51,13 +51,15 @@ _**C’est clairement une des solutions les plus abouties sur le marché mais il
 # Objectifs et valeur ajoutée :
 ## Objectifs : 
 
-L'objectif principal de cette application mobile est de faciliter l'accès aux parkings disponibles sur le site de Louvain la neuve. L'application affichera les parkings proches de la position de l'utilisateur ainsi que leur disponibilité. Il pourra alors choisir le parking qui lui conviendra le mieux et aura un parcours gps le dirigeant vers celui-ci.
+L'objectif principal de cette application mobile est de faciliter l'accès aux parkings disponibles sur le site de Louvain la neuve dans un premier temps. L'application affichera les parkings proches de la position de l'utilisateur ainsi que leur disponibilité. Il pourra alors choisir le parking qui lui conviendra le mieux et aura un parcours gps le dirigeant vers celui-ci.
 
 Cela permettra de diminuer le temps de recherche des utilisateurs d'une place de parking ainsi que les différents trajets pour trouver une place.
 
 ## Valeur ajoutée : 
 
 Pour l'utilisateur de l'application, cela lui offrira un gain de temps évitant ainsi le temps perdu pour la recherche d'une place de parking. Il économisera de précieuses minutes, de l'essence  et réduira le stress de trouver une place.
+
+Pour l'entreprise, c'est l'occasion d'adopter une démarche RSE qui profitera au développement des réseaux de transport en commun dans les villes. On leur évite également de se préoccuper de leur politique de stationnement et on leur fournit une "sécurité" à l'entrée du parking.
 
 # Liste des contraintes (techniques, financières, technologiques, utilisateurs, …)
 
@@ -82,7 +84,7 @@ Il n'y aurait pas de grandes contraintes pour les utilisateurs, ils devront bén
 * https://bx1.be/categories/news/une-premiere-a-bruxelles-une-entreprise-publique-partage-son-parking-avec-les-riverains/ 
 
 Résumé : partenariat entre 3 entités (VGC, parking.brussels, BePark) pour mettre à dispositions des riverains les places du parking d’un campus universitaire. Tout le monde peut s’y parquer moyennant un abonnement de 60 euros par mois. 
-On y parle aussi de « Good Move » qui est un plan régional de mobilité pour la Région de Bruxelles-Capitale. Un des plans d’action de « Good Move » vise à désengorger les voiries pour permettre aux autres modes de transports de se développer dans la Région Bruxelles-Capitale. En donnant accès aux places inoccupées dans les parkings privés des entreprises, on aide à la mise en œuvre de ce plan d’action.
+On y parle aussi de « Good Move » qui est un plan régional de mobilité pour la Région de Bruxelles-Capitale. Un des plans d’action de « Good Move » vise à désengorger les voiries pour permettre aux autres modes de transports de se développer dans la Région Bruxelles-Capitale.
 
 * Informations sur « Good Move » : https://mobilite-mobiliteit.brussels/fr/good-move/les-declinaisons-good-move,  https://mobilite-mobiliteit.brussels/fr/good-move 
 
