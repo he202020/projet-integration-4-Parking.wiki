@@ -1,17 +1,51 @@
 # Description du projet
 
-Ce projet vise à développer une application mobile qui indique à son utilisateur les places de parking libres les plus proches. Les utilisateurs de l'application auront une liste de parkings proches de lui avec la distance en voiture indiquée. En plus de cela, un code couleur sera proposé afin de voir la tendance d'utilisation du parking en temps réel. 
+## Sujet
 
-Pour des soucis de simplicité et de réalisme financier, le système de comptage des voitures se fera à l'entrée des parkings, un mécanisme sera installé et comptera les voitures qui sont passées dans un sens et celles passées dans un autre sens. 
-Dans le cadre de ce prototype nous allons nous limiter à un certain nombre de parking dans Louvain-la-Neuve car l'implémentation nécessite une infrastructure sur les parkings et c'est pourquoi nous nous limiterons dans un premier temps à un seul, voir deux parkings.
-Le parking derrière l'Ephec offre un environnement favorable à cette implémentation. Il a un nombre fini d'entrées et sorties. De plus, les utilisateurs ont souvent besoin d'une place de parking assez rapidement et proche d'un endroit précis.
+Notre projet est de développer une application qui servira à trouver le parking libre le plus proche. Nous produirons conjointement à l’application, un appareil électronique couplé à une caméra pour identifier le véhicule entrant/sortant ainsi que compter le nombre de places restantes dans le parking.
+Une fois lancée, l’application nous affiche (en tant qu’utilisateur) les différents parkings partenaires qui sont proches de notre localisation. Nous serons également informés pour chaque parking : de la distance entre nous et le parking mentionné, du nombre de places restantes et de la période d’affluence.
+
+## Problématique
+
+Nous avions d’abord pensé à développer cette application pour aider les étudiants de Louvain-la-Neuve à perdre moins de temps à la recherche d’un parking libre. Après nous être renseigné sur le sujet, nous sommes tombés sur le plan régional de mobilité « Good Move » qui a été adopté en Région Bruxelles-Capitale. Ce plan est une initiative du gouvernement bruxellois pour fluidifier la circulation et rendre plus efficace les réseaux de transports en commun. 
+Nous souhaitons apporter notre aide à ce plan en répondant à un des besoins concernant le problème du stationnement : « une voirie trop encombré ».
+C’est donc dans cette optique que nous souhaitons utiliser des parkings privés partiellement inoccupés pour désengorger la voirie au profit d’autres modes de transport. Nous proposons donc à des privés de gérer leur politique de stationnement pour tendre vers une utilisation plus responsable de leurs parkings. 
+Nous choisissons aussi d’opérer sur les parkings privés qui ont une unique entrée/sortie par soucis de moyens techniques et financiers. Le parking derrière l'Ephec offre un environnement favorable à l'implémentation de notre prototype.
+
+## Avantages
+
+Nous sommes conscients que l’idée en elle-même n’est pas novatrice. Nous proposons cependant une solution plus complète que nos concurrents : 
+
+### Polly
+
+Polly est une application qui aide à trouver des places de parkings libres autour de soi. L’application va définir un itinéraire avec des probabilités de trouver un emplacement libre autour de l’adresse entrée. 
+Le problème est que justement ce ne sont que des probabilités de trouver de la place donc ce n’est pas précis. 
+De plus l’application n’est fonctionnelle que dans certaines zones car l’entreprise ne collecte des données que dans certaines villes.
+
+**Vise plutôt les particuliers**
+
+### Parking souterrain
+
+A l’entrée des parkings de certains parkings souterrains il y a des panneaux digitaux qui indiquent si le parking est libre et affiche combien il reste de place. Il n’y a pas d’application mobile mais c’est sur place qu’on trouve l’information. Il y a un capteur par emplacement de parking donc c’est une façon très précise de savoir combien de place il reste.
+ 
+**Seulement cela demande une très grosse infrastructure et ce sont souvent des parkings payants.**
+**On sait combien de places il y a,  mais on ne sait pas où elles se trouvent précisément.**
+
+### Parkki
+
+Entreprise qui met en place plusieurs types de services liés au comptage de parking. Vise plutôt les entreprises ou institutions urbaines. C’est un service payant avec plusieurs types de service et différents types de comptage.
+Il y a une application web et mobile qui permet de gérer et de personnaliser les services proposés.
+
+**C’est clairement une des solutions les plus abouties sur le marché mais il faut en payer le prix car c’est assez perfectionné.**
+
+
 
 # Schéma
 ![projet intgration maquette](https://user-images.githubusercontent.com/99193770/192212757-23765af9-5c95-4127-9cc9-43f9ddba4549.PNG)
 
 
 
-# Objectifs et valeur ajoutée : 
+# Objectifs et valeur ajoutée :
 ## Objectifs : 
 
 L'objectif principal de cette application mobile est de faciliter l'accès aux parkings disponibles sur le site de Louvain la neuve. L'application affichera les parkings proches de la position de l'utilisateur ainsi que leur disponibilité. Il pourra alors choisir le parking qui lui conviendra le mieux et aura un parcours gps le dirigeant vers celui-ci.
