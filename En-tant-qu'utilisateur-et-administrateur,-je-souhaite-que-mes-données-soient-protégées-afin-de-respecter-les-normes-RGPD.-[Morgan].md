@@ -1,5 +1,8 @@
 ## Description, intérêt et objectif
 
+L'objectif est d'harmoniser, de moderniser et de renforcer les politiques de confidentialité et de traitement des données.
+
+Le interet est d'assurer la protection des données collectées, que vous soyez un client, une entreprise, ou un citoyen visitant la page de l'application. Nous allons au-delà de la simple protection des données et traitons les données personnelles de manière confidentielle. Les internautes peuvent accéder à votre application et prendre connaissance de notre politiques de confidentialité et de cookies.
 
 ## Critères d'acceptation
 [Les critères choisis par votre équipe et applicables à toutes vos US.
