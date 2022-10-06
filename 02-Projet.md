@@ -7,7 +7,8 @@ Une fois lancée, l’application nous affiche (en tant qu’utilisateur) les di
 
 ## Problématique
 
-Nous avions d’abord pensé à développer cette application pour aider les étudiants de Louvain-la-Neuve à perdre moins de temps à la recherche d’un parking libre. Après nous être renseigné sur le sujet, nous sommes tombés sur le plan régional de mobilité « Good Move » qui a été adopté en Région Bruxelles-Capitale. Ce plan est une initiative du gouvernement bruxellois pour fluidifier la circulation et rendre plus efficace les réseaux de transports en commun. 
+Nous avions d’abord pensé à développer cette application pour aider les étudiants de Louvain-la-Neuve à perdre moins de temps à la recherche d’un parking libre. Après nous être renseigné sur le sujet, nous sommes tombés sur le plan régional de mobilité « Good Move » qui a été adopté en Région Bruxelles-Capitale. Ce plan est une initiative du gouvernement bruxellois pour fluidifier la circulation et rendre plus efficace les réseaux de transports en commun.
+
 Nous souhaitons apporter notre aide à ce plan en répondant à un des besoins concernant le problème du stationnement : « une voirie trop encombré ».
 C’est donc dans cette optique que nous souhaitons utiliser des parkings privés partiellement inoccupés pour désengorger la voirie au profit d’autres modes de transport. Nous proposons donc à des privés de gérer leur politique de stationnement pour tendre vers une utilisation plus responsable de leurs parkings. 
 Nous choisissons aussi d’opérer sur les parkings privés qui ont une unique entrée/sortie par soucis de moyens techniques et financiers. Le parking derrière l'Ephec offre un environnement favorable à l'implémentation de notre prototype.
