@@ -3,7 +3,7 @@
 ## Sujet
 
 Notre projet consiste à développer une application qui servira à trouver le parking libre le plus proche. Nous produirons conjointement à l’application, un appareil électronique couplé à une caméra pour identifier le véhicule entrant/sortant ainsi que compter le nombre de places restantes dans le parking.
-Une fois lancée, l’application nous affiche (en tant qu’utilisateur) les différents parkings partenaires qui sont proches de notre localisation. Nous serons également informés pour chaque parking : de la distance entre nous et le parking mentionné, du nombre de places restantes et de la période d’affluence.
+Une fois lancée, l’application nous affiche (en tant qu’utilisateur) les différents parkings partenaires qui sont proches de notre localisation. Nous serons également informés pour chaque parking : de la distance entre nous et le parking mentionné, du nombre de places restantes et de la période d’affluence (cfr Maquette).
 
 ## Problématique
 
