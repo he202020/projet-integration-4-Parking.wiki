@@ -3,6 +3,7 @@
 ## Sujet
 
 Notre projet consiste à développer une application qui servira à trouver le parking libre le plus proche. Nous produirons conjointement à l’application, un appareil électronique couplé à une caméra pour identifier le véhicule entrant/sortant ainsi que compter le nombre de places restantes dans le parking.
+
 Une fois lancée, l’application nous affiche (en tant qu’utilisateur) les différents parkings partenaires qui sont proches de notre localisation. Nous serons également informés pour chaque parking : de la distance entre nous et le parking mentionné, du nombre de places restantes et de la période d’affluence (cfr Maquette).
 
 ## Problématique
@@ -11,6 +12,7 @@ Nous avions d’abord pensé à développer cette application pour aider les ét
 
 Nous souhaitons apporter notre aide à ce plan en répondant à un des besoins concernant le problème du stationnement : « une voirie trop encombré ».
 C’est donc dans cette optique que nous souhaitons utiliser des parkings privés partiellement inoccupés pour désengorger la voirie au profit d’autres modes de transport. Nous proposons donc à des privés de gérer leur politique de stationnement pour tendre vers une utilisation plus responsable de leurs parkings. 
+
 Nous choisissons aussi d’opérer sur les parkings privés qui ont une unique entrée/sortie par soucis de moyens techniques et financiers. Le parking derrière l'Ephec offre un environnement favorable à l'implémentation de notre prototype.
 
 ## Avantages
