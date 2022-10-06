@@ -40,3 +40,7 @@ Il n'y a pas de différenciation entre les utilisateurs, tous sont client de l'a
 17) En tant qu'utilisateur, je souhaite avoir l'option d'entrer une adresse pour trouver un parking, afin de trouver le parking libre le plus proche de ma destination
 
 18) En tant qu'administrateur, je souhaite que l'application indique la capacité du parking, afin d'informer les utilisateurs des parkings divers
+
+19) En tant qu'administrateur, je souhaite proposer un choix de langue, afin de permettre au utilisateurs de visionner l'application dans leurs langue
+
+20) 
