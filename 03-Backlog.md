@@ -43,4 +43,6 @@ Il n'y a pas de différenciation entre les utilisateurs, tous sont client de l'a
 
 19) En tant qu'administrateur, je souhaite proposer un choix de langue, afin de permettre au utilisateurs de visionner l'application dans leurs langue
 
-20) 
+20) En tant qu'utilisateur je souhaite pouvoir avoir l'application sur IOS, afin de pouvoir l'utiliser sur mon telephone
+
+21) En tant qu'utilisateur je souhaite pouvoir avoir l'application sur Android, afin de pouvoir l'utiliser sur mon telephone
