@@ -40,7 +40,7 @@ _**C’est clairement une des solutions les plus abouties sur le marché mais il
 
 
 
-# Schéma
+# Maquette
 ![projet intgration maquette](https://user-images.githubusercontent.com/99193770/192212757-23765af9-5c95-4127-9cc9-43f9ddba4549.PNG)
 
 
