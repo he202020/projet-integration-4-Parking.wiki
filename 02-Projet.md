@@ -36,7 +36,7 @@ _**On sait combien de places il y a,  mais on ne sait pas où elles se trouvent 
 
 ### Parkki
 
-Entreprise qui met en place plusieurs types de services liés au comptage de parking. Vise plutôt les entreprises ou institutions urbaines. C’est un service payant avec plusieurs types de service et différents types de comptage.
+Entreprise qui met en place plusieurs types de services liés au comptage de parking. Vise plutôt les entreprises ou institutions urbaines. C’est un service payant avec plusieurs types de services et différents types de comptage.
 Il y a une application web et mobile qui permet de gérer et de personnaliser les services proposés.
 
 _**C’est clairement une des solutions les plus abouties sur le marché mais il faut en payer le prix car c’est assez perfectionné.**_
