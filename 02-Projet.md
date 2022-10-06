@@ -74,3 +74,19 @@ Nous avons choisi le parking situé en face du bâtiment de l'école, il n'a qu'
 
 Il n'y aurait pas de grandes contraintes pour les utilisateurs, ils devront bénéficier d'un smartphone avec un système de localisation afin de bénéficier des distances des différents parkings. De plus, l'application sera seulement utile aux utilisateurs possédant une voiture.
 
+## Bibliographie
+
+* https://bx1.be/categories/news/une-premiere-a-bruxelles-une-entreprise-publique-partage-son-parking-avec-les-riverains/ 
+
+Résumé : partenariat entre 3 entités (VGC, parking.brussels, BePark) pour mettre à dispositions des riverains les places du parking d’un campus universitaire. Tout le monde peut s’y parquer moyennant un abonnement de 60 euros par mois. 
+On y parle aussi de « Good Move » qui est un plan régional de mobilité pour la Région de Bruxelles-Capitale. Un des plans d’action de « Good Move » vise à désengorger les voiries pour permettre aux autres modes de transports de se développer dans la Région Bruxelles-Capitale. En donnant accès aux places inoccupées dans les parkings privés des entreprises, on aide à la mise en œuvre de ce plan d’action.
+
+* Informations sur « Good Move » : https://mobilite-mobiliteit.brussels/fr/good-move/les-declinaisons-good-move,  https://mobilite-mobiliteit.brussels/fr/good-move 
+
+* https://blog.izix.eu/fr/pourquoi-mettre-une-politique-de-stationnement-en-place-dans-votre-entreprise 
+
+Résumé : On y décrit ce qu’est une « politique de stationnement » et en quoi celle-ci permet d’adopter une démarche RSE.
+
+* https://mobilite-mobiliteit.brussels/sites/default/files/gm_q7_stationnement_fr_v4.pdf 
+
+Résumé : Ce document détail l’utilisation des places de parkings en région Bruxelles-capitale. 
