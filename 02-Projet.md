@@ -22,21 +22,21 @@ Polly est une application qui aide à trouver des places de parkings libres auto
 Le problème est que justement ce ne sont que des probabilités de trouver de la place donc ce n’est pas précis. 
 De plus l’application n’est fonctionnelle que dans certaines zones car l’entreprise ne collecte des données que dans certaines villes.
 
-**Vise plutôt les particuliers**
+_**Vise plutôt les particuliers**_
 
 ### Parking souterrain
 
 A l’entrée des parkings de certains parkings souterrains il y a des panneaux digitaux qui indiquent si le parking est libre et affiche combien il reste de place. Il n’y a pas d’application mobile mais c’est sur place qu’on trouve l’information. Il y a un capteur par emplacement de parking donc c’est une façon très précise de savoir combien de place il reste.
  
-**Seulement cela demande une très grosse infrastructure et ce sont souvent des parkings payants.**
-**On sait combien de places il y a,  mais on ne sait pas où elles se trouvent précisément.**
+_**Seulement cela demande une très grosse infrastructure et ce sont souvent des parkings payants.**_
+_**On sait combien de places il y a,  mais on ne sait pas où elles se trouvent précisément.**_
 
 ### Parkki
 
 Entreprise qui met en place plusieurs types de services liés au comptage de parking. Vise plutôt les entreprises ou institutions urbaines. C’est un service payant avec plusieurs types de service et différents types de comptage.
 Il y a une application web et mobile qui permet de gérer et de personnaliser les services proposés.
 
-**C’est clairement une des solutions les plus abouties sur le marché mais il faut en payer le prix car c’est assez perfectionné.**
+_**C’est clairement une des solutions les plus abouties sur le marché mais il faut en payer le prix car c’est assez perfectionné.**_
 
 
 
