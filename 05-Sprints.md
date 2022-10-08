@@ -36,4 +36,15 @@ de ce que vous pouriez faire pour améliorer votre productivité ?
 
 ### [8 Octobre 2022](https://github.com/he202020/projet-integration-4-Parking/wiki/Sprint-planning-meeting-8-Octobre-2022)
 
+## Daily scrum meeting
+
+## Sprint Review
+
+[8 Octobre 2022](https://github.com/he202020/projet-integration-4-Parking/wiki/Sprint-review-8-Octobre-2022)
+
+## Sprint Retrospective
+
+[8 Octobre 2022](https://github.com/he202020/projet-integration-4-Parking/wiki/Sprint-retrospective-8-Octobre-2022)
+
+
 
