@@ -31,3 +31,9 @@ des résultats obtenus ?
 de l'efficacité de l'équipe ? Des relations dans l'équipe ?
 de vos méthodes de tavail ? Des outils que vous utilisez ?
 de ce que vous pouriez faire pour améliorer votre productivité ?
+
+## Sprint planning meeting
+
+### [8 Octobre 2022](https://github.com/he202020/projet-integration-4-Parking/wiki/Sprint-planning-meeting-8-Octobre-2022)
+
+
