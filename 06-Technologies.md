@@ -10,6 +10,8 @@ Il est très pratique car il est utilisé pour développer des applications mobi
 **Python** **librairie** **opencv** permet de faire des tâches de traitement d'images et de vision par ordinateur. Python librairie opencv nous offre un grand éventail de fonctionnalités, comme la détection d'objets ainsi que la reconnaissance de visages et le suivi.
 
 **Node Js** 
+
+
 Son succès le rend populaire car elle a beaucoup d'avantage notamment:
 - La rapidité vu qu'il utilise le JS dans le backend; cela permet d'exécuter le code très rapidement.
 - Utilisant le moteur V8 de Google permet de compiler le JS directement dans le code machine.
