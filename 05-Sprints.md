@@ -1,6 +1,6 @@
 
 Pour CHAQUE sprint,
-[Sprint 1](https://github.com/he202020/projet-integration-4-Parking/wiki/Sprint-1)
+## [Sprint 1](https://github.com/he202020/projet-integration-4-Parking/wiki/Sprint-1)
 
 --
 Chacun des aspects ci-dessous doivent être traités,
