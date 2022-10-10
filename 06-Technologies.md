@@ -20,7 +20,7 @@ Son succès le rend populaire car elle a beaucoup d'avantage notamment:
  - Elle est mono-thread.
 
 
-** PostgreSQL**
+**PostgreSQL**
 
 Comparé à MySQL, PostgreSQL:
 - est doté d'un planificateur et d'un optimiseur de requêtes sophistiqués permettant de gagner en temps dans l'exécution de ces dernières.
