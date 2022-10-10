@@ -17,6 +17,7 @@ Son succès le rend populaire car elle a beaucoup d'avantage notamment:
 - Elle est idéale pour les applications Web et mobiles à temps réelle.
 - Elle est plus facile à déployer.
  - Elle est mono-thread.
+
 ** PostgreSQL**
 Comparé à MySQL, PostgreSQL:
 - est doté d'un planificateur et d'un optimiseur de requêtes sophistiqués permettant de gagner en temps dans l'exécution de ces dernières.
