@@ -11,7 +11,6 @@ Il est très pratique car il est utilisé pour développer des applications mobi
 
 **Node Js** 
 
-
 Son succès le rend populaire car elle a beaucoup d'avantage notamment:
 - La rapidité vu qu'il utilise le JS dans le backend; cela permet d'exécuter le code très rapidement.
 - Utilisant le moteur V8 de Google permet de compiler le JS directement dans le code machine.
@@ -20,7 +19,9 @@ Son succès le rend populaire car elle a beaucoup d'avantage notamment:
 - Elle est plus facile à déployer.
  - Elle est mono-thread.
 
+
 ** PostgreSQL**
+
 Comparé à MySQL, PostgreSQL:
 - est doté d'un planificateur et d'un optimiseur de requêtes sophistiqués permettant de gagner en temps dans l'exécution de ces dernières.
 - Elle est excellente pour les requêtes avec des sous requêtes.
