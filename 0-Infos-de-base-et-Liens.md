@@ -1,6 +1,6 @@
 ## Membres du groupe + nom du projet + idée du projet
 
-Projet de gestionnaire de parkings : 
+Projet de gestionnaire de parkings : Click-N-Park
 
 | Nom Prénom | Identifiant github | Lien vers la US |
 | ------------- | ------------- | ------------- |
