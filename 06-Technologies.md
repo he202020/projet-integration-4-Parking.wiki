@@ -6,6 +6,12 @@ Par exemple: backend, frontend, db, techno intégrée, etc, etc…
 Nous allons utiliser **ReactNative** car c'est un framework d'applications mobiles open source.
 Il est très pratique car il est utilisé pour développer des applications mobiles pour Android ainsi que  iOS avec une base unique de code. Vu que c'est une application
 
+- C'est actuellement le troisième framework le plus utilisé dans le développement des applications mobiles, cela peut donc être un atout de le connaitre en arrivant sur le monde du travail.
+- Permet de coder directement une application fonctionnant sur android et ios car il est compilé en Java et en Swift.
+- React native à été créé initialement par Facebook et est maintenant open-source et utilisé par de nombreuses entreprises. On peut donc le considérer comme étant de confiance.
+- Les bases de JavaScript sont utiles pour l'apprentissage de react Native, vu le temps qu'il nous est donné, il est alors plus intéressant de partir d'une base que nous avons tous déjà utilisé.
+- Puisqu'il est utilisé par beaucoup de sociétés, on peut considérer qu'il va grandir rapidement et des fonctionnalités seront ajoutées
+
 
 **Python** **librairie** **opencv** permet de faire des tâches de traitement d'images et de vision par ordinateur. Python librairie opencv nous offre un grand éventail de fonctionnalités, comme la détection d'objets ainsi que la reconnaissance de visages et le suivi.
 
