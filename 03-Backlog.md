@@ -46,3 +46,7 @@ Il n'y a pas de différenciation entre les utilisateurs, tous sont client de l'a
 20) En tant qu'utilisateur je souhaite pouvoir avoir l'application sur IOS, afin de pouvoir l'utiliser sur mon telephone
 
 21) En tant qu'utilisateur je souhaite pouvoir avoir l'application sur Android, afin de pouvoir l'utiliser sur mon telephone
+
+22) En tant qu'utilisateur, je souhaite avoir une navigation facile a travers l'application, afin de pouvoir l'utiliser sans mode d'emplois
+
+22) en tant qu'administrateur, je souhaite une page web d'administration, afin de pouvoir gerer le site via mon ordinateur
