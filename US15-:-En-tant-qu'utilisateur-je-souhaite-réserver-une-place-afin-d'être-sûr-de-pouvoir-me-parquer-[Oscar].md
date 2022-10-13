@@ -30,7 +30,8 @@ Par ex :
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+
+Depuis la liste des parkings, l'utilisateur clique sur un parking, à la description et peut alors cliquer sur réserver. Il aura alors une notification comme quoi sa place de parking est réservée.
 
 ## Maquettes
 
@@ -40,7 +41,9 @@ Par ex :
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+- La liste des parkings doit être créée
+- La description des parkings doit être créée
+- La liaison frontend base de données doit être créée.
 
 ## Utilisation de l'API
 
@@ -52,13 +55,14 @@ Par ex :
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+Lecture de la DB pour avoir les places disponibles.
+Ecriture sur la DB pour réserver la place et la lier avec la plaque d'immatriculation.
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
-... 
+- Création d'un bouton pour réserver
+- Création du backend pour traiter la demande de réservation
+- Création d'un décompte afin de lancer le temps de réservation.
 
 * Estimation du temps de réalisation : 
 * Estimation de la complexité :
