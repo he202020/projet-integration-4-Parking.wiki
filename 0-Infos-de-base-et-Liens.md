@@ -8,9 +8,9 @@ Projet de gestionnaire de parkings : Click-N-Park
 | Holsters Morgan  | MorganHolsters | Content Cell  |
 | Geonet Antoine  | he202020  | [US 2](https://github.com/he202020/projet-integration-4-Parking/wiki/US-2) |
 | Libon Noé  | NoeLibon  | Content Cell  |
-| Hacquin Sébastian  | SebastianHac  | Content Cell  |
+| Hacquin Sébastian  | SebastianHac  | Content Cell  | [US 6](https://github.com/he202020/projet-integration-4-Parking/wiki/US-6) |
 | Misson Oscar  | MissonO  | Content Cell  |
-|KOUVAHE  Serge|kouvahe81|[US 7](https://github.com/he202020/projet-integration-4-Parking/wiki/US-07), [US 8](https://github.com/he202020/projet-integration-4-Parking/wiki/US-8), [US 12](https://github.com/he202020/projet-integration-4-Parking/wiki/US-12)|
+|KOUVAHE  Serge|kouvahe81|[US 7](https://github.com/he202020/projet-integration-4-Parking/wiki/US-07)|
 
 ## Lien vers le résumé des activités
 
