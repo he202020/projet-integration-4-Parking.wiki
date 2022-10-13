@@ -6,7 +6,7 @@ Projet de gestionnaire de parkings :
 | ------------- | ------------- | ------------- |
 | Vanderhulst Pauline  | Pauline02102  | Content Cell  |
 | Holsters Morgan  | MorganHolsters | Content Cell  |
-| Geonet Antoine  | he202020  | [US 2](https://github.com/he202020/projet-integration-4-Parking/wiki/US-2), [US 4](https://github.com/he202020/projet-integration-4-Parking/wiki/US-4) |
+| Geonet Antoine  | he202020  | [US 2](https://github.com/he202020/projet-integration-4-Parking/wiki/US-2) |
 | Libon Noé  | NoeLibon  | Content Cell  |
 | Hacquin Sébastian  | SebastianHac  | Content Cell  |
 | Misson Oscar  | MissonO  | Content Cell  |
