@@ -1,3 +1,45 @@
+# Project Overview
+
+## Definition du projet
+
+- [ ]  Technologies front-end  
+    - [] Analyse des besoins    
+    - [] Comparaison des alternative (language)
+- [ ]  Technologies back-end  
+    - [] Analyse des besoins
+    - [] Comparaison des alternative (language)
+- [x]  Ecrire une description du projet
+- [ ]  Trouvez le client
+- [x] Trouvez des solutions existantes similaire et analyse
+- [] Cahier des charges
+    - [] 
+
+
+## Plannification du projet
+
+- [ ]  Breakdown du projet en US et taches techniques
+- [] Definir la methodologie de travail
+    - [] Frequence et heures de reunions
+    - [] Attribution des secretaires de chaques meeting
+    - [] Attribution des responsables meeting
+- [ ]  Definir les deadlines pour chaques taches / US
+- [ ]  Definir le temps necessaire des US
+- [ ]  Definir le temps necessaire des taches
+- [ ]  Determiner la convention de code
+- [ ]  Determiner les resources requise, formations, videos utiles ... Et le mettre a disposition sur Discord
+
+## Implementing the Project Plan
+
+- [ ]  Control the work in progress by monitoring and reviewing performance (*Milestone Chart*)
+- [ ]  Provide feedback
+- [ ]  Negotiate materials, supplies, and services
+- [ ]  Resolve differences and changes
+
+## Completing the Project
+
+- [ ]  Check that the quality specifications of the project were met
+- [ ]  Evaluation review
+
 # Description du projet
 
 ## Sujet
