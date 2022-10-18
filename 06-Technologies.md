@@ -25,7 +25,8 @@ Des services tels que [Pile d'appels](https://callstack.com/), [Manoir logiciel]
 
 Obtenez de l'aide sur [StackOverflow](https://stackoverflow.com/questions/tagged/react-native), [Reddit](https://www.reddit.com/r/reactnative/) or [Codeur](https://www.codementor.io/react-native-experts). Vous trouverez toujours quelqu'un pour vous aider. Vous pouvez également obtenir de l'aide du [Communauté Reactiflux Discord](https://discord.gg/reactiflux), les [Réagissez au groupe Facebook natif](https://www.facebook.com/groups/react.native.community), et le [Communauté React Native Spectrum](https://spectrum.chat/react-native).
 - Les bases de JavaScript sont utiles pour l'apprentissage de react Native, vu le temps qu'il nous est donné, il est alors plus intéressant de partir d'une base que nous avons tous déjà utilisé.
-- La performance du fait qu'il n'est pas une application HTML5 ou hybride mais une vrai application de part ces composants natifs 
+- La performance du fait qu'il n'est pas une application HTML5 ou hybride mais une vraie application de part ces composants natifs 
+
 - React Native permet de créer des interfaces utilisateur uniques et accrocheuses grâce à des composants déclaratifs prédéfinis, tels que Picker, Button, Slider, Switch, etc. Vous pouvez également créer vos propres composants avec [TouchableNatif](https://reactnative.dev/docs/touchablenativefeedback) et [TouchableOpacité](https://reactnative.dev/docs/touchableopacity). De nombreux composants spécifiques à iOS et Android sont disponibles pour le faire fonctionner efficacement sur les mobiles Android et iOS.
 
 **Python** **librairie** **opencv** permet de faire des tâches de traitement d'images et de vision par ordinateur. Python librairie opencv nous offre un grand éventail de fonctionnalités, comme la détection d'objets ainsi que la reconnaissance de visages et le suivi.
