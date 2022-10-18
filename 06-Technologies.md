@@ -34,13 +34,38 @@ Obtenez de l'aide sur [StackOverflow](https://stackoverflow.com/questions/tagged
 **Node Js** 
 
 Son succès le rend populaire car elle a beaucoup d'avantage notamment:
-- La rapidité vu qu'il utilise le JS dans le backend; cela permet d'exécuter le code très rapidement.
-- Utilisant le moteur V8 de Google permet de compiler le JS directement dans le code machine.
-- L'utilisation du NPM (Node Package Manager) qui possède un certains nombres d'outils et de modules autonomes d'où sa souplesse.
-- Elle est idéale pour les applications Web et mobiles à temps réelle.
-- Elle est plus facile à déployer.
- - Elle est mono-thread.
+-  Excellent API Rest:
+Node.Js donne la possibilité d’exécuter plusieurs requêtes vers le serveur simultanément, car c’est un système « single thread » non bloquant. Il est capable de gérer une multitude de requêtes sans attendre que la requête précédemment exécutée  soit terminée.
+- Excellentes performances
+ Le traitement d'une multitude d’opérations dans sa boucle d’événements, offre des performances incroyables.  Cette performance élevée s’explique par une conception asynchrone (modèle non bloquant) permettant d’éviter les attentes. Ainsi, plusieurs requêtes peuvent être lancées en parallèle. Les résultats sont traités au fil de l'eau.
+De plus, Node.Js est léger et la technologie est basée sur le très puissant moteur V8 de Google Chrome, ce qui offre des performances incroyables aux applications web qui doivent chercher des informations et exécuter une multitude de requêtes. 
 
+.
+Image illustrative
+
+
+![image](https://user-images.githubusercontent.com/93136077/196334127-7a789fc0-3235-42b6-af4e-e31fded8864f.png)
+
+- Une grande flexibilité
+Etant dans un grand écosystème de librairies open-source, il offre la possibilité aux développeurs d’ajouter les modules nécessaires pour une application web Node.Js. Un développeur qui maîtrise le JavaScript peut concevoir le backend et le frontend d’une application web ce qui est notre cas. La très grande communauté JavaScript (le langage de programmation le plus utilisé sur le web) travaille constamment sur la création de nouveaux modules. Des entreprises telles que Netflix, PayPal et IBM utilisent la technologie Node.Js.
+
+Node.Js est très évolutif. Une application peut être décomposée, il est donc possible d’ajouter une nouvelle architecture très rapidement sans affecter tous vos services. Cela facilite les mises à jour et les évolutions éventuelles sur votre web application. 
+- Gain en temps de développement
+Le temps de développement peut être considérablement réduit. Le code JavaScript peut être partagé sur le frontend et le backend par un seul développeur.
+- Une bonne stack technique
+Utilisant du JavaScript côté serveur en backend et côté interface frontend avec les différents frameworks frontend tels que le React.Js, le Next.Js, Vue.Js ou Angular.Js, l'application web utilise du JavaScript partout. Avant Node.js, JavaScript était uniquement utilisé pour le développement frontend (côté client). Il était nécessaire d'utiliser un autre langage de programmation pour la partie backend (côté serveur). Cela permet un gain de temps et d'argent car au lieu d'avoir deux équipes et d'utiliser deux technologie il n'en faut qu'une.
+- Le gestionnaire de packages npm
+Initialement gestionnaire de packages de Node.js, [npm](https://www.npmjs.com/) est aujourd'hui le gestionnaire de packages du monde JavaScript. On y trouve aussi bien des modules pour le backend que pour le frontend.
+
+Les développeurs sont très actifs. Ils contribuent constamment à l'amélioration des librairies Node.js au point d'en faire un problème à part entière : la [JavaScript fatigue](http://thefullstack.xyz/javascript-fatigue/).
+
+Comparaison des gestionnaires de packages
+- Une technologie stable et éprouvée
+Node.js n’est plus la petite dernière des technologies. C'est une technologie utilisée et éprouvée par les [géants du web](https://www.netguru.co/blog/top-companies-used-nodejs-production) : Netflix, Trello, PayPal, LinkedIn, Walmart, Uber, Medium, Groupon, Ebay ou la NASA.
+
+Une politique très stricte a été mise en place au sujet des mises à jour et du suivi des versions Node.js. Les deux points importants sont les suivants :
+
+Chaque mise à jour majeure est suivie d'une période de 18 mois de support actif + 12 mois de maintenance
 
 **PostgreSQL**
 
