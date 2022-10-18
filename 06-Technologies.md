@@ -3,15 +3,25 @@ Pour chaque technologie utilisée, la citer, expliquer son intérêt, justifier 
 (et expliquer les alternative envisageables si pertinent)
 Par exemple: backend, frontend, db, techno intégrée, etc, etc…
 
-Nous allons utiliser **ReactNative** car c'est un framework d'applications mobiles open source.
-Il est très pratique car il est utilisé pour développer des applications mobiles pour Android ainsi que  iOS avec une base unique de code. Vu que c'est une application
+Nous allons utiliser **ReactNative** pour les raison suivante:
+- c'est un framework d'applications mobiles open source permettant ainsi d'avoir les avantages de l'open source (pas de contrainte de licence, une code évolutive de par le nombre d'utilisateurs et le renforcement de la sécurité)
 
-- C'est actuellement le troisième framework le plus utilisé dans le développement des applications mobiles, cela peut donc être un atout de le connaitre en arrivant sur le monde du travail.
-- Permet de coder directement une application fonctionnant sur android et ios car il est compilé en Java et en Swift.
-- React native à été créé initialement par Facebook et est maintenant open-source et utilisé par de nombreuses entreprises. On peut donc le considérer comme étant de confiance.
+- Actuellement c'est le troisième framework le plus utilisé dans le développement des applications mobiles et cela ne cesse de croitre chaque année. Le graphique ci-dessous nous l'illustre bien. 
+![image](https://user-images.githubusercontent.com/93136077/196322646-e41dfd53-d543-40af-b046-a4bdd88a81cb.png)
+
+- Il est multiplateforme car permettant de développer  en une seule fois sur Android et iOS une application de haute qualité.
+
+- Permet un développement facile et plus rapide comparé à Java, Objective C et C#
+rapide car il intègre des composants native(barre de progression, liste déroulante, presse-papier, etc... ) qui accélère considérablement le processus de développement et la fonction rechargement à chaud évitant ainsi une compilation à chaque fois. 
+- Comparé à Java , Objective C et C# son développement coute moins cher.
+
+- Le React native a une très grande communauté ce qui permet une évolution rapide du code et surtout de trouver rapidement des solutions en cas de problèmes avec une fonctionnalité ou un composant. 
+Des services tels que [Pile d'appels](https://callstack.com/), [Manoir logiciel](https://swmansion.com/), [Microsoft](https://www.microsoft.com/en-gb/) et [Rouge infini](https://infinite.red/) ont contribué à ce cadre. Vous trouverez de nombreux composants et bibliothèques React Native créés par la communauté de développeurs sur des sites comme [JS.coach](https://js.coach/?collection=React+Native) et [Annuaire natif](https://www.native.directory/).
+
+Obtenez de l'aide sur [StackOverflow](https://stackoverflow.com/questions/tagged/react-native), [Reddit](https://www.reddit.com/r/reactnative/) or [Codeur](https://www.codementor.io/react-native-experts). Vous trouverez toujours quelqu'un pour vous aider. Vous pouvez également obtenir de l'aide du [Communauté Reactiflux Discord](https://discord.gg/reactiflux), les [Réagissez au groupe Facebook natif](https://www.facebook.com/groups/react.native.community), et le [Communauté React Native Spectrum](https://spectrum.chat/react-native).
 - Les bases de JavaScript sont utiles pour l'apprentissage de react Native, vu le temps qu'il nous est donné, il est alors plus intéressant de partir d'une base que nous avons tous déjà utilisé.
-- Puisqu'il est utilisé par beaucoup de sociétés, on peut considérer qu'il va grandir rapidement et des fonctionnalités seront ajoutées
-
+- La performance du fait qu'il n'est pas une application HTML5 ou hybride mais une vrai application de part ces composants natifs 
+- React Native permet de créer des interfaces utilisateur uniques et accrocheuses grâce à des composants déclaratifs prédéfinis, tels que Picker, Button, Slider, Switch, etc. Vous pouvez également créer vos propres composants avec [TouchableNatif](https://reactnative.dev/docs/touchablenativefeedback) et [TouchableOpacité](https://reactnative.dev/docs/touchableopacity). De nombreux composants spécifiques à iOS et Android sont disponibles pour le faire fonctionner efficacement sur les mobiles Android et iOS.
 
 **Python** **librairie** **opencv** permet de faire des tâches de traitement d'images et de vision par ordinateur. Python librairie opencv nous offre un grand éventail de fonctionnalités, comme la détection d'objets ainsi que la reconnaissance de visages et le suivi.
 
