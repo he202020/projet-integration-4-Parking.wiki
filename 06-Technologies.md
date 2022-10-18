@@ -40,9 +40,7 @@ Node.Js donne la possibilité d’exécuter plusieurs requêtes vers le serveur 
  Le traitement d'une multitude d’opérations dans sa boucle d’événements, offre des performances incroyables.  Cette performance élevée s’explique par une conception asynchrone (modèle non bloquant) permettant d’éviter les attentes. Ainsi, plusieurs requêtes peuvent être lancées en parallèle. Les résultats sont traités au fil de l'eau.
 De plus, Node.Js est léger et la technologie est basée sur le très puissant moteur V8 de Google Chrome, ce qui offre des performances incroyables aux applications web qui doivent chercher des informations et exécuter une multitude de requêtes. 
 
-.
 Image illustrative
-
 
 ![image](https://user-images.githubusercontent.com/93136077/196334127-7a789fc0-3235-42b6-af4e-e31fded8864f.png)
 
