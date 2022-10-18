@@ -3,18 +3,21 @@ Pour chaque technologie utilisée, la citer, expliquer son intérêt, justifier 
 (et expliquer les alternative envisageables si pertinent)
 Par exemple: backend, frontend, db, techno intégrée, etc, etc…
 
-Nous allons utiliser **ReactNative** pour les raison suivante:
+Nous allons utiliser **ReactNative** pour les raisons suivantes:
 - c'est un framework d'applications mobiles open source permettant ainsi d'avoir les avantages de l'open source (pas de contrainte de licence, une code évolutive de par le nombre d'utilisateurs et le renforcement de la sécurité)
 
-- Actuellement c'est le troisième framework le plus utilisé dans le développement des applications mobiles et cela ne cesse de croitre chaque année. Le graphique ci-dessous nous l'illustre bien. 
+- Actuellement c'est le troisième framework le plus utilisé dans le développement des applications mobiles et cela ne cesse de croitre chaque année. Le graphique ci-dessous l'illustre bien. 
 
 
 ![image](https://user-images.githubusercontent.com/93136077/196322646-e41dfd53-d543-40af-b046-a4bdd88a81cb.png)
+
 
 - Il est multiplateforme car permettant de développer  en une seule fois sur Android et iOS une application de haute qualité.
 
 - Permet un développement facile et plus rapide comparé à Java, Objective C et C#
 rapide car il intègre des composants native(barre de progression, liste déroulante, presse-papier, etc... ) qui accélère considérablement le processus de développement et la fonction rechargement à chaud évitant ainsi une compilation à chaque fois. 
+
+
 - Comparé à Java , Objective C et C# son développement coute moins cher.
 
 - Le React native a une très grande communauté ce qui permet une évolution rapide du code et surtout de trouver rapidement des solutions en cas de problèmes avec une fonctionnalité ou un composant. 
