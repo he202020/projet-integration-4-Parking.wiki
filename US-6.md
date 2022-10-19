@@ -17,5 +17,5 @@ Lorsque j’accède à la liste des parkings à proximité de moi, je peux visua
 * Il visualise le pourcentage de places libres de chaque parking.
 
 ### TACHES TECHNIQUES
-- Créer une colonne à côté de chaque parking qui affiche le nombre de places libres restantes.
-- Créer une colonne à côté de chaque parking qui affiche le ratio {places libres/total des places} en pourcents.
+* Créer une colonne à côté de chaque parking qui affiche le nombre de places libres restantes.
+* Créer une colonne à côté de chaque parking qui affiche le ratio {places libres/total des places} en pourcents.
