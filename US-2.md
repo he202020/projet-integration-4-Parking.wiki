@@ -49,17 +49,18 @@ L’application doit pouvoir localisé de manière simple l’utilisateur avec l
  
 ## Utilisation de l'API
  
-GET localisation
-GET parkings
-POST parking/itinerary
+* GET localisation
+* POST localisation
+* GET parkings
+* POST parkings/:id/itinerary
  
 ## Librairies
  
-[Librairies nécessaires pour l'implémentation de la US]
+### API Google maps
+* Distance Matrix API
+* Geolocation API
  
 ## Impact sur la DB
- 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
  
 Cette fonctionnalité utilise la DB en lecture uniquement.
  
