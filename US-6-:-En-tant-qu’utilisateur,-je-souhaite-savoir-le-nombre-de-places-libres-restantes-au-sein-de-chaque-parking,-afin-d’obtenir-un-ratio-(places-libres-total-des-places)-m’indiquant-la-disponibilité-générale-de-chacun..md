@@ -1,6 +1,4 @@
-## US 6 :
-
-Description, intérêts et objectifs
+## Description, intérêts et objectifs :
 
 Lorsque l'utilisateur se rendra sur la page principale de l'application, il aura droit à une liste des parkings proches. Chaque parking aura à côté de son nom, un quota des places disponibles sur le total existant.
 
