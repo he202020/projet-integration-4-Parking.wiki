@@ -31,6 +31,8 @@ Lorsque l’utilisateur clique sur un des parking affichés, un itinéraire s’
 * La documentation de la US est réalisée
  
 # Apparence / Layout
+
+![iPhone 8 - 1](https://user-images.githubusercontent.com/94972132/196721423-de2d8808-0ea8-4728-bea2-f9c950dbefef.png)
  
 ## Emplacement
  
