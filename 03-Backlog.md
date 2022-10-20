@@ -9,7 +9,7 @@ Il n'y a pas de différenciation entre les utilisateurs, tous sont client de l'a
 
 2) En tant qu’utilisateur, je souhaite voir la distance qui me sépare d’un parking afin de faire mon choix et afin de connaitre mon heure d'arrivée. [Antoine]
 
-3) En tant qu’utilisateur, je souhaite voir l’adresse de chaque parking afin de savoir où je vais garer ma voiture. [Oscar]
+3) [En tant qu'utilisateur, je souhaite réserver une place afin d'être sûr de pouvoir me parquer](https://github.com/he202020/projet-integration-4-Parking/wiki/US15-:-En-tant-qu'utilisateur-je-souhaite-r%C3%A9server-une-place-afin-d'%C3%AAtre-s%C3%BBr-de-pouvoir-me-parquer-%5BOscar%5D) [Oscar]
 
 4) En tant qu'utilisateur, je souhaite avoir une liste des parkings afin de savoir ceux qui ont au moins une place de libre et ceux qui sont complets. [Antoine]
 
