@@ -1,4 +1,4 @@
-## Description de l'utilisateur:
+## Description de l'utilisateur :
 
 Les utilisateurs de l'application sont des employés des entreprises partenaires qui souhaite avoir accès à une application pour trouver une place de parking proche de leur destination/localisation actuelle.
 
