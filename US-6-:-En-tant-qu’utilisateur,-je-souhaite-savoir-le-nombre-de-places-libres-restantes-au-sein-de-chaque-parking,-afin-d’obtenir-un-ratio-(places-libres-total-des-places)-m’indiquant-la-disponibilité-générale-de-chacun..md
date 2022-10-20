@@ -40,7 +40,7 @@ Notre application sert avant tout à ce que nos clients repèrent les parkings l
 3. Le capteur 1/2 s'allume seul pendant un cours instant (une personne est passée devant), il n'y a aucun changement au niveau du quota.
 
 ### MAQUETTE D’ECRAN
-![image](https://user-images.githubusercontent.com/82592862/196690167-cfef0ae4-64c8-41fd-a3d0-8dd3a9a9b4f3.png)
+![image](C:\Users\Sébastian\Desktop\Projet d'intégration\maquette.png)
 
 ### ACCEPTANCE
 * L’utilisateur accède à l’application.
