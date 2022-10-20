@@ -49,4 +49,6 @@ Il n'y a pas de différenciation entre les utilisateurs, tous sont client de l'a
 
 22) En tant qu'utilisateur, je souhaite avoir une navigation facile a travers l'application, afin de pouvoir l'utiliser sans mode d'emplois
 
-22) en tant qu'administrateur, je souhaite une page web d'administration, afin de pouvoir gérer le site via mon ordinateur
+22) En tant qu'administrateur, je souhaite une page web d'administration, afin de pouvoir gérer le site via mon ordinateur
+
+23) En tant qu'utilisateur, je souhaite ajouter du temps avant la fin de la réservation de ma place afin d'être sur de l'avoir si j'ai du retard.
