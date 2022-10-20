@@ -15,6 +15,9 @@ L’application va permettre de choisir un parking qui se trouve proche de l’u
 * L’application envoie une notification pour prévenir l’utilisateur.
 * L’utilisateur peut choisir un nouveau parking.
 
+### TEMPS ESTIME
+2 heures.
+
 ### TACHES TECHNIQUES
 * Mettre en place une fonctionnalité qui repère si un parking choisi par l’utilisateur devient complet.
 * Mettre en place une fonctionnalité qui envoie une notification qui alerte l’utilisateur.
