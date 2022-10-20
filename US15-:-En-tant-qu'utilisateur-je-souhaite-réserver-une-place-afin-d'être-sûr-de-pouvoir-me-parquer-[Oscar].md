@@ -11,6 +11,7 @@ Pour l'utilisateur, c'est un gain de temps possible certains jours car au lieu d
 
 * Lorsque l'utilisateur clique sur "réserver une place", la place lui est directement attribuée en fonction de sa plaque d'immatriculation.
 * La place de parking est retirée des places disponibles dans le parking sélectionné.
+* Lors de la réservation de la place, un timing de x minutes se lance pour la réservation de la place. Si à la fin de ce timer, l'utilisateur n'est pas encore arrivé, la place lui est démise.
 
 ## Validations génériques
 
@@ -69,6 +70,7 @@ Ecriture sur la DB pour réserver la place et la lier avec la plaque d'immatricu
 
 - Création d'un bouton pour réserver
 - Création du backend pour traiter la demande de réservation
+- Création du timer
 - Liaison du backend et frontend
 
 * Estimation du temps de réalisation : 12h
