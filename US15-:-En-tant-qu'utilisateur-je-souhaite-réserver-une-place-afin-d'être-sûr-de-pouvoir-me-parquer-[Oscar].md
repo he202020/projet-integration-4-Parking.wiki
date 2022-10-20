@@ -33,12 +33,15 @@ Depuis la liste des parkings, l'utilisateur clique sur un parking, à la descrip
 ## Maquettes
 
 - Page de garde : 
+
 ![image](https://user-images.githubusercontent.com/75579209/196884868-459023e3-aa45-4d90-83b6-62795ddbfc99.png)
 
 - Infos parking : 
+
 ![image](https://user-images.githubusercontent.com/75579209/196884949-20bae960-0277-4516-bc94-9376ecbed5eb.png)
 
 - Infos réservation : 
+
 ![image](https://user-images.githubusercontent.com/75579209/196884794-dfb07e4e-66a3-4a46-9328-9f3d6ada89c0.png)
 
 # Dépendances techniques
@@ -66,6 +69,7 @@ Ecriture sur la DB pour réserver la place et la lier avec la plaque d'immatricu
 
 - Création d'un bouton pour réserver
 - Création du backend pour traiter la demande de réservation
+- Liaison du backend et frontend
 
 * Estimation du temps de réalisation : 12h
 * Estimation de la complexité : 
