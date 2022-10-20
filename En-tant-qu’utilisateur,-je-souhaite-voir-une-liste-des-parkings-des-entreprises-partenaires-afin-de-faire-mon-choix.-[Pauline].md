@@ -19,4 +19,5 @@ Quand l'utilisateur a cliqué sur " parking proche de toi " il peut avoir accès
 Etant donné que l’utilisateur  à accès a l’application une fois téléchargée il peut voir la liste des parkings des entreprises partenaire afin de faire son choix pour se garer ou il le veut.
 
 ## TACHES TECHNIQUES :
+-       Mettre en place un bouton qui permet d'accéder a la liste de parkings.
 -	Mettre en place une liste qui permet a l’utilisateur de voir les parkings des entreprises partenaire.
