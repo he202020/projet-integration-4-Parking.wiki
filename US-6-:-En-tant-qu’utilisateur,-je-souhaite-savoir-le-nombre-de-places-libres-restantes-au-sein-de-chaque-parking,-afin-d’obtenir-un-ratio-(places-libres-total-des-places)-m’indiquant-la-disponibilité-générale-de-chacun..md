@@ -7,7 +7,7 @@ Chaque entreprise peut avoir un/plusieurs parkings qui ont chacun un nombre déf
 _Exemple : l'EPHEC à 1 parking qui compte 55 places, dont 30 sont déjà prises. On se retrouve donc avec un ratio : 30/55._
 
 Cette fonctionnalité permettra à l'utilisateur d'estimer quels sont ses chances de trouver une place en arrivant.
-Notre application sert avant tout à ce que nos clients repèrent les parkings libres les plus proches. C'est une des fonctions clé de notre application. Son importance est assez haute : 9/10.
+Notre application sert avant tout à ce que nos clients repèrent les parkings libres les plus proches. C'est une des fonctions clé de notre application. Son importance est assez haute : **9/10**.
 
 Cette fonctionnalité sera mise en place de la manière suivante :
 
@@ -21,8 +21,6 @@ Notre boîtier (qui comprendra un raspberry pi, une caméra et 2 capteurs infrar
 Cette incrémentation/décrémentation se fait dans la table "parking" de notre base de donnée.
 
 Une méthode est ensuite appelée depuis l'API pour récupérer le quota et l'envoyer sur la page "liste des parkings".
-
-Cette informations sera dès lors visible depuis la page principal lorsque l'utilisateur scrollera pour trouver un parking qui lui convient.
 
 ### VALEUR D’IMPORTANCE
 9/10, car c’est indispensable pour l’utilisateur de savoir à l’avance s’il aura facile de se garer.
