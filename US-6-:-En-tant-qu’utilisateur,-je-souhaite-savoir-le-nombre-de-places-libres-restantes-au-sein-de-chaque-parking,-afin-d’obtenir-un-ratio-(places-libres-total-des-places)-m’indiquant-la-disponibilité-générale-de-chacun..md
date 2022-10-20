@@ -1,3 +1,7 @@
+## Description de l'utilisateur:
+
+Les utilisateurs de l'application sont des employés des entreprises partenaires qui souhaite avoir accès à une application pour trouver une place de parking proche de leur destination/localisation actuelle.
+
 ## Description, intérêts et objectifs :
 
 Lorsque l'utilisateur se rendra sur la page principale de l'application, il aura droit à une liste des parkings proches. Chaque parking aura à côté de son nom, un quota des places disponibles sur le total existant.
@@ -27,7 +31,7 @@ Notre application sert avant tout à ce que nos clients repèrent les parkings l
 
 ### Validation
 
-* Les 2 
+* Les 2 capteurs fonctionnent et sont alimenté par le raspberry pi
 
 ### Scénarios
 
