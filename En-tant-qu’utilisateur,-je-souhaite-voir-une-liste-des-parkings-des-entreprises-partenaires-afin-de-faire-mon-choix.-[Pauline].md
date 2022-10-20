@@ -11,6 +11,10 @@ Sa complexité est de 2/10
  
 ![maquette](https://user-images.githubusercontent.com/99193770/193518274-63504821-2e4c-4c51-b198-e14ef641bd9f.PNG)
 
+## CRITERE D'ACCEPTATION :
+
+Quand l'utilisateur a cliqué sur " parking proche de toi " il peut avoir accès à la liste de parking.
+
 ## ACCEPTATION : 
 Etant donné que l’utilisateur  à accès a l’application une fois téléchargée il peut voir la liste des parkings des entreprises partenaire afin de faire son choix pour se garer ou il le veut.
 
