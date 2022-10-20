@@ -72,4 +72,4 @@ Ecriture sur la DB pour réserver la place et la lier avec la plaque d'immatricu
 - Liaison du backend et frontend
 
 * Estimation du temps de réalisation : 12h
-* Estimation de la complexité : 
+* Estimation de la complexité : abordable
