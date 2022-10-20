@@ -81,7 +81,13 @@ Comparé à MySQL, PostgreSQL:
 
 ## OpenCV
 
-OpenCv (Open Source Computer Vision Library) est une librairie open source de vision par ordinateur (computer vision) et de machine learning. La librairie offre diverses possibilités : 
+OpenCv.AI (Open Source Computer Vision Library) est une librairie open source de vision par ordinateur (computer vision) et de machine learning. La librairie offre diverses possibilités : 
 
 - Détection et suivi : Les algorithmes permettent de détecter et suivre des objets avec le flux de la camera. 
 - Estimation d'une position d'un homme : Ces algorithmes sont utiles pour beaucoup d'applications différentes, de l'analyse d'exercices sportifs jusqu'à l'utilisation de vêtements en réalité augmentée.
+- Imagerie médicale
+- Calibration de camera
+
+## PyTesseract
+
+Tesseract est un moteur de reconnaissance optique de caractère.
