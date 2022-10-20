@@ -1,6 +1,7 @@
 ## VALEUR D’IMPORTANCE : 
 Son importance est de 8/10 car c’est grâce à cette liste de parkings que l’utilisateur peut faire son choix de ou il veut se garer.
-DESCRIPTION : 
+
+## DESCRIPTION : 
 Lorsque que je suis sur la page d'accueil, je peux cliquer sur le bouton " parking proche de moi", afin de voir ceux qui sont proche de moi.
 
 ## MAQUETTES D’ECRAN :
