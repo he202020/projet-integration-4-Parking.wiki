@@ -9,22 +9,19 @@ Pour l'utilisateur, c'est un gain de temps possible certains jours car au lieu d
 
 ## Validations fonctionnelles spécifiques à la US
 
-* Lorsque l'utilisateur clique sur "reserver une place", la place lui est directement attribuée en fonction de sa plaque d'immatriculation.
-* Si l'utilisateur ne se présente pas avec sa voiture après un temps x, la place lui est désatribuée.
+* Lorsque l'utilisateur clique sur "réserver une place", la place lui est directement attribuée en fonction de sa plaque d'immatriculation.
+* La place de parking est retirée des places disponibles dans le parking sélectionné.
 
 ## Validations génériques
 
-[Les critères choisis par votre équipe et applicables à toutes vos US. 
-
-Par ex :
 
 * La US est couverte par plusieurs tests unitaires, et tous les tests passent
-* Le taux de couverture de test de la US est de min XX %
+* Le taux de couverture de test de la US est de min 50 %
 * Le client a testé lui-même la US et l'a validée
 * Au moins un autre développeur a fait une "review de code"
 * Le code de la US est déployé sur la branche production
 * La documentation de la US est réalisée
-* ... ]
+
 
 
 # Apparence / Layout
@@ -35,7 +32,14 @@ Depuis la liste des parkings, l'utilisateur clique sur un parking, à la descrip
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+- Page de garde : 
+![image](https://user-images.githubusercontent.com/75579209/196884868-459023e3-aa45-4d90-83b6-62795ddbfc99.png)
+
+- Infos parking : 
+![image](https://user-images.githubusercontent.com/75579209/196884949-20bae960-0277-4516-bc94-9376ecbed5eb.png)
+
+- Infos réservation : 
+![image](https://user-images.githubusercontent.com/75579209/196884794-dfb07e4e-66a3-4a46-9328-9f3d6ada89c0.png)
 
 # Dépendances techniques
 
@@ -62,10 +66,9 @@ Ecriture sur la DB pour réserver la place et la lier avec la plaque d'immatricu
 
 - Création d'un bouton pour réserver
 - Création du backend pour traiter la demande de réservation
-- Création d'un décompte afin de lancer le temps de réservation.
 
-* Estimation du temps de réalisation : 
-* Estimation de la complexité :
+* Estimation du temps de réalisation : 12h
+* Estimation de la complexité : 
 
 
 Proposition : En tant qu'utilisateur, je souhaite ajouter du temps avant la fin de la réservation de ma place afin d'être sur de l'avoir si j'ai du retard.
