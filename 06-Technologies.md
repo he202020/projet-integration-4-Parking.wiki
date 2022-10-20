@@ -75,3 +75,13 @@ Comparé à MySQL, PostgreSQL:
 - PostgreSQL propose une licence MIT qui est plus permissive que la licence GPL de MySQL
 - ne dépend pas d'un contributeur principal privé ce qui le rend plus enrichissant.
 - permet une meilleure migration de MySQL  vers PostgreSQL.
+
+
+**OpenCV et PyTesseract**
+
+## OpenCV
+
+OpenCv (Open Source Computer Vision Library) est une librairie open source de vision par ordinateur (computer vision) et de machine learning. La librairie offre diverses possibilités : 
+
+- Détection et suivi : Les algorithmes permettent de détecter et suivre des objets avec le flux de la camera. 
+- Estimation d'une position d'un homme : Ces algorithmes sont utiles pour beaucoup d'applications différentes, de l'analyse d'exercices sportifs jusqu'à l'utilisation de vêtements en réalité augmentée.
