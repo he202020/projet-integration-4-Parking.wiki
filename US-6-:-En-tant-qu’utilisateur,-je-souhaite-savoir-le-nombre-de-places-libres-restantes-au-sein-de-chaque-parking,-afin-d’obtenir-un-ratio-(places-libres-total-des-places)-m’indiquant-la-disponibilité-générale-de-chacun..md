@@ -31,7 +31,7 @@ Notre application sert avant tout à ce que nos clients repèrent les parkings l
 
 ### Validation
 
-* Les 2 capteurs fonctionnent et sont alimenté par le raspberry pi
+* Les 2 capteurs fonctionnent et sont alimentés par le raspberry pi
 
 ### Scénarios
 
