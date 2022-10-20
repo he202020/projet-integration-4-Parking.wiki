@@ -12,7 +12,7 @@ _Exemple : l'EPHEC à 1 parking qui compte 55 places, dont 30 sont déjà prises
 
 Cette fonctionnalité sera mise en place de la manière suivante :
 
-Notre boîtier (qui comprendra un raspberry pi, une caméra et 2 capteurs infrarouge) enverra un signal qui sera interprété de différentes manières.
+Notre boîtier (qui comprendra un raspberry pi, une caméra et 2 capteurs infrarouge) enverra des signaux qui seront interprétés de différentes manières.
 
 * Si le capteur 1 détecte un mouvement avant le capteur 2 et que les 2 restent allumé pendant un cours laps de temps, cela veut dire qu'une voiture rentre dans le parking (on incrémente). 
 
