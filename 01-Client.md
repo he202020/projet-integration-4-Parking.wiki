@@ -15,3 +15,12 @@ Si l'application se développe, il sera possible d'élargir la liste des utilisa
 ## Liste des réunions avec le client + liste des questions préparées pour ces réunions + prises de notes de ces réunions
 
 ## Liste des contraintes (techniques, financières, technologiques, utilisateurs, …)
+
+### Techniques : 
+
+Nous devons avoir une caméra avec un traitement de l'image qui puisse lire la plaque d'immatriculation d'une voiture en tout temps.
+La base de données ainsi que le backend et frontend doit être hébergé sur un serveur. Tandis que le traitement de l'image se fera sur un rasberry pi directement relié à la camera. Celui-ci doit communiquer avec le serveur.
+
+### Financières : 
+
+Nous devons avoir un système moins cher que la concurrence afin de pouvoir survivre sur le marché.
