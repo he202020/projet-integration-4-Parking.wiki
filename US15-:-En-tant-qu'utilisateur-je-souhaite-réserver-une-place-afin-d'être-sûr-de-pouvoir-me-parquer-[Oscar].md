@@ -73,6 +73,3 @@ Ecriture sur la DB pour réserver la place et la lier avec la plaque d'immatricu
 
 * Estimation du temps de réalisation : 12h
 * Estimation de la complexité : 
-
-
-Proposition : En tant qu'utilisateur, je souhaite ajouter du temps avant la fin de la réservation de ma place afin d'être sur de l'avoir si j'ai du retard.
