@@ -2,7 +2,7 @@
 En tant qu’utilisateur, je souhaite recevoir une notification lorsque le parking est complet, afin de choisir un nouveau parking libre dans les plus brefs délais.
 
 ### VALEUR D’IMPORTANCE
-5/10, car c’est une fonctionnalité qui aide, mais qui n’est pas 100% indispensable.
+6/10, car c’est une fonctionnalité qui aide, mais qui n’est pas 100% indispensable.
 
 ### DESCRIPTION
 L’application va permettre de choisir un parking qui se trouve proche de l’utilisateur. Le problème est lorsqu’entre-temps, ce parking n’est plus disponible car il est maintenant complet. Le but est donc de prévenir l’utilisateur que le parking en question est complet, grâce à une notification/alerte.
