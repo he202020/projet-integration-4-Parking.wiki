@@ -48,5 +48,14 @@ de ce que vous pouriez faire pour améliorer votre productivité ?
 
 * [8 Octobre 2022](https://github.com/he202020/projet-integration-4-Parking/wiki/Sprint-retrospective-8-Octobre-2022)
 
+## Reu 22-10-22
+
+- Avancer dans le github
+- Lire ce que serge dans le google doc pour traitement des signaux
+- Regarder ce que Noé a fais pour la DB
+- Combiner le frontend et backend
+- Rassembler les codes et mettre sur le main pour avoir la meme base
+- Avancer sur ses US perso
+- - Oscar : cahier des charges ( pq on utilise python et pas autre chose )
 
 
