@@ -9,7 +9,7 @@ Projet de gestionnaire de parkings : Click-N-Park
 | Geonet Antoine  | he202020  | [US 2](https://github.com/he202020/projet-integration-4-Parking/wiki/US-2) |
 | Libon Noé  | NoeLibon  | Content Cell  |
 | Hacquin Sébastian  | SebastianHac | [US 6](https://github.com/he202020/projet-integration-4-Parking/wiki/US-6) |
-| Misson Oscar  | MissonO  | Content Cell  |
+| Misson Oscar  | MissonO  | [US15](https://github.com/he202020/projet-integration-4-Parking/wiki/US15-:-En-tant-qu'utilisateur-je-souhaite-r%C3%A9server-une-place-afin-d'%C3%AAtre-s%C3%BBr-de-pouvoir-me-parquer-%5BOscar%5D)|
 |KOUVAHE  Serge|kouvahe81|[US 7](https://github.com/he202020/projet-integration-4-Parking/wiki/US-07)|
 
 ## Lien vers le résumé des activités
