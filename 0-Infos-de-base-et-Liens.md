@@ -5,7 +5,7 @@ Projet de gestionnaire de parkings : Click-N-Park
 | Nom Prénom | Identifiant github | Lien vers la US |
 | ------------- | ------------- | ------------- |
 | Vanderhulst Pauline  | Pauline02102  | [US 1](https://github.com/he202020/projet-integration-4-Parking/wiki/En-tant-qu%E2%80%99utilisateur,-je-souhaite-voir-une-liste-des-parkings-des-entreprises-partenaires-afin-de-faire-mon-choix.-%5BPauline%5D) 
-| Holsters Morgan  | MorganHolsters | [US99](https://github.com/he202020/projet-integration-4-Parking/wiki/US-Perso-Morgan---En-tant-qu'administrateur,-je-souhaite-une-page-web-d'administration,-afin-de-pouvoir-g%C3%A9rer-le-site-via-mon-ordinateur)  |
+| Holsters Morgan  | MorganHolsters | [US-Morgan](https://github.com/he202020/projet-integration-4-Parking/wiki/US-Perso-Morgan---En-tant-qu'administrateur,-je-souhaite-une-page-web-d'administration,-afin-de-pouvoir-g%C3%A9rer-le-site-via-mon-ordinateur)  |
 | Geonet Antoine  | he202020  | [US 2](https://github.com/he202020/projet-integration-4-Parking/wiki/US-2) |
 | Libon Noé  | NoeLibon  | Content Cell  |
 | Hacquin Sébastian  | SebastianHac | [US 6](https://github.com/he202020/projet-integration-4-Parking/wiki/US-6) |
