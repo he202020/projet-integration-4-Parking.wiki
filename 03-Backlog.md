@@ -52,3 +52,5 @@ Il n'y a pas de différenciation entre les utilisateurs, tous sont client de l'a
 22) En tant qu'administrateur, je souhaite une page web d'administration, afin de pouvoir gérer le site via mon ordinateur
 
 23) En tant qu'utilisateur, je souhaite ajouter du temps avant la fin de la réservation de ma place afin d'être sur de l'avoir si j'ai du retard.
+
+24) En tant qu'utilisateur, je souhaite connaitre les détails de chaque parking, afin de m'aider au mieux pour mon choix.
