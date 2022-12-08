@@ -3,23 +3,41 @@
 2  [Infos de base et liens][infoBase]
 
 3  [Client][client]
+
 4  [Projet][projet]
+
 5  [Backlog][backlog]
+
 6  [Integration][integration]
+
 7  [Sprint][sprint]
+
 8  [Technologies][technologies]
+
 9  [Méthodologie][methodologie]
+
 10 [Architecture et schémas][architecture]
+
 11 [Testing][testing]
+
 12 [Sécurité][securite]
+
 13 [DevOps][devops]
+
 14 [GDPR][gdpr]
+
 15 [RSE][rse]
+
 16 [A mettre en avant][avant]
+
 17 [Manuel d'utilisation][manuel]
+
 18 [Ressources][ressources]
+
 * [Résumé personnel][resumePerso]
+
 * [US personnelles vidéo][usPerso]
+
 * [Vidéo et screenshot du projet][screenshot]
 
 
