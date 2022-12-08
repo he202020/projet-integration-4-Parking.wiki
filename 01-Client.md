@@ -1,6 +1,7 @@
 ## Description du client
 
 Le client choisi sera l'EPHEC, nous souhaitons mettre en place le gestionnaire de parking afin de faciliter la vie des étudiants venants en voiture, ainsi que celle des professeurs. Ceci permettra de possiblement réduire le nombre de retards engendrés par la recherche d'une place de parking avant les cours. 
+
 Notre application aura comme autres clients les entreprises, les écoles, les universités et autres institutions.
 ## Description des utilisateurs cibles
 
