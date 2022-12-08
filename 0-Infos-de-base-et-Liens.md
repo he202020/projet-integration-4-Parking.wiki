@@ -16,7 +16,6 @@ Projet de gestionnaire de parkings : Click-N-Park
 
 ## Lien vers l'application
 
-## Lien vers le gestionnaire de sources
 
 ## Lien vers le gestionnaire de tâches
 
