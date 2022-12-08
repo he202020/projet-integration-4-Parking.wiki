@@ -13,7 +13,11 @@ Il n'y a pas de différenciation entre les utilisateurs, tous sont client de l'a
 
 4) En tant qu'utilisateur, je souhaite avoir une liste des parkings afin de savoir ceux qui ont au moins une place de libre et ceux qui sont complets. [Antoine]
 
-5) En tant qu’utilisateur, je souhaite pouvoir filtrer les parkings pour afficher uniquement ceux où il reste des places afin de ne pas m’attarder inutilement sur de parkings complets. [Pauline]
+5.1) En tant qu’utilisateur, je souhaite pouvoir filtrer les parkings pour afficher uniquement ceux où il reste des places afin de ne pas m’attarder inutilement sur de parkings complets. [Pauline]
+
+5.2) En tant qu'utilisateur je souhaite pouvoir faire une recherche de parkings par nom avec une bar de recherche [Pauline]
+
+
 
 6) En tant qu'utilisateur, j'aimerais savoir le nombre de places libres restantes au sein de chaque parking afin d'obtenir un ratio places libres/total des places, m'indiquant la disponibilité générale de chacun. [Noé]
 
