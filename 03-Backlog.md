@@ -13,11 +13,11 @@ Lien `https://github.com/he202020/projet-integration-4-Parking/wiki/_new`
 
 ### Template User stories
 * User Story :
-# Description :
-# Maquette :
-# Critères d'acceptations :
+*  Description :
+*  Maquette :
+*  Critères d'acceptations :
 
-# Analyse Technique :
-## Prérequis
-## API
-## Impact sur la DB
+*  Analyse Technique :
+*  Prérequis
+*  API
+* Impact sur la DB
