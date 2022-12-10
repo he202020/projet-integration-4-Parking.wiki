@@ -1,9 +1,12 @@
 
 * A. Liste et description des différents types d'utilisateurs
 
-Il n'y a pas de différenciation entre les utilisateurs, tous sont client de l'application et ont accès aux mêmes données. 
+L'administrateur : Il donne accès aux utilisateurs de l'applications car chaque utilisateur doit être lié à une plaque d'immatriculation pour des raisons de sécurité. 
 
-* B. Liste ordonnées par ordre de priorité de toutes les User stories imaginées
+
+Les utilisateurs sont tous ceux que l'administrateur à validé. Ainsi ils pourront avoir accès à toutes les fonctionnalités de l'application.
+
+* B. Liste ordonnées par ordre et par  priorité de toutes les Users stories imaginées
 
 1) En tant qu’utilisateur, je souhaite voir une liste des parkings des entreprises partenaires afin de faire mon choix. [Pauline]
 
@@ -15,7 +18,7 @@ Il n'y a pas de différenciation entre les utilisateurs, tous sont client de l'a
 
 5.1) En tant qu’utilisateur, je souhaite pouvoir filtrer les parkings pour afficher uniquement ceux où il reste des places afin de ne pas m’attarder inutilement sur de parkings complets. [Pauline]
 
-5.2) En tant qu'utilisateur je souhaite pouvoir faire une recherche de parkings par nom avec une bar de recherche [Pauline]
+5.2) En tant qu'utilisateur je souhaite avoir la liste des parkings avec le nombre de place disponible [Serge]
 
 
 
@@ -23,7 +26,7 @@ Il n'y a pas de différenciation entre les utilisateurs, tous sont client de l'a
 
 7) En tant qu'utilisateur, je souhaite connaitre les tendances d'utilisation des parkings afin de pouvoir prévoir mes déplacements [Serge]
  
-8) En tant qu'utilisateur, je souhaite connaitre les conditions de paiements de chaque parking (gratuit, payant, vignette, …). [Serge]
+8) En tant qu'utilisateur, je souhaite avoir les statistiques d'utilisations en fonction de chaque parking et d'un jour donné.  [Serge]
 
 9) En tant qu'utilisateur, je souhaite recevoir une notification lorsque le parking est complet afin de choisir un nouveau parking libre dans les plus brefs délai. [Noé]
 
