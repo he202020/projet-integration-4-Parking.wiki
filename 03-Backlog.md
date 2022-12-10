@@ -12,7 +12,7 @@ Les utilisateurs sont tous ceux que l'administrateur à validé. Ainsi ils pourr
 Lien `https://github.com/he202020/projet-integration-4-Parking/wiki/_new`
 
 ### Template User stories
-# User Story :
+* User Story :
 # Description :
 # Maquette :
 # Critères d'acceptations :
