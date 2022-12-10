@@ -1,4 +1,4 @@
-1 [Infos-de-base-et-Liens]
+1 [Accueil]
 
 3  [Client][client]
 
