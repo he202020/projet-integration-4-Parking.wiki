@@ -9,7 +9,7 @@ Les utilisateurs sont tous ceux que l'administrateur à validé. Ainsi ils pourr
 * B. Liste ordonnées par ordre et par priorité de toutes les User stories imaginées
 
 
-[User stories triés par ordre de priorité] (https://github.com/he202020/projet-integration-4-Parking/wiki/User-stories-tri%C3%A9s-par-ordre-de-priorit%C3%A9)
+(User stories triés par ordre de priorité) 
 
 ### Template User stories
 * User Story :
