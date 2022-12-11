@@ -1,36 +1,36 @@
 1 [Home][home]
 
-3  [Client][client]
+2  [Client][client]
 
-4  [Projet][projet]
+3  [Projet][projet]
 
-5  [Backlog][backlog]
+4  [Backlog][backlog]
 
-6  [Integration][integration]
+5  [Integration][integration]
 
-7  [Sprint][sprint]
+6  [Sprint][sprint]
 
-8  [Technologies][technologies]
+7  [Technologies][technologies]
 
-9  [Méthodologie][methodologie]
+8  [Méthodologie][methodologie]
 
-10 [Architecture et schémas][architecture]
+9 [Architecture et schémas][architecture]
 
-11 [Testing][testing]
+10 [Testing][testing]
 
-12 [Sécurité][securite]
+11 [Sécurité][securite]
 
-13 [DevOps][devops]
+12 [DevOps][devops]
 
-14 [GDPR][gdpr]
+13 [GDPR][gdpr]
 
-15 [RSE][rse]
+14 [RSE][rse]
 
-16 [A mettre en avant][avant]
+15 [A mettre en avant][avant]
 
-17 [Manuel d'utilisation][manuel]
+16 [Manuel d'utilisation][manuel]
 
-18 [Ressources][ressources]
+17 [Ressources][ressources]
 
 * [Résumé personnel][resumePerso]
 
