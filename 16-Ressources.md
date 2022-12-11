@@ -19,6 +19,9 @@
 * Guide pour utiliser des capteurs avec Raspberry Pi : https://www.youtube.com/watch?v=gnE4v-PcYKQ&list=PLxeqFn0-My5EbGVFjLYRO3WSzgdpYKq3Q&index=13
 * Vidéo intéressante sur l'OCR : https://www.youtube.com/watch?v=ZNrteLp_SvY&list=PLxeqFn0-My5EbGVFjLYRO3WSzgdpYKq3Q&index=1
 
+## Autres :
+* Comment deployer l'application React Native sur le cloud : https://blog.instabug.com/react-native-app-ios-android/
+
 Dès que vous utilisez une ressource, l'indiquer ici.
 
 Qu'il s'agisse d'un site web, d'un livre, d'une vidéo, …
