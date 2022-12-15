@@ -1,4 +1,4 @@
-1 [Home][home]
+1 [Infos de base et liens][home]
 
 2  [Client][Client]
 
