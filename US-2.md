@@ -21,15 +21,6 @@ Si sa localisation n’est pas activée, un pop l’invite à activer celle-ci s
 Si il n’y a aucun parking dans les 5 kilomètres à la ronde, un message indique qu’il n’y a aucun parking proche
 Lorsque l’utilisateur clique sur un des parking affichés, un itinéraire s’ouvre dans l’application de carte par défaut de l’appareil utilisé.
  
-## Validations génériques
- 
-* La US est couverte par plusieurs tests unitaires, et tous les tests passent
-* Le taux de couverture de test de la US est de min XX %
-* Le client a testé lui-même la US et l'a validée
-* Au moins un autre développeur a fait une "review de code"
-* Le code de la US est déployé sur la branche production
-* La documentation de la US est réalisée
- 
 # Apparence / Layout
 
 ![iPhone 8 - 1](https://user-images.githubusercontent.com/94972132/196721423-de2d8808-0ea8-4728-bea2-f9c950dbefef.png)
