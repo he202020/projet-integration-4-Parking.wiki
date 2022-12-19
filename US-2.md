@@ -50,17 +50,14 @@ La base de donnée avec les parkings doit être mise en place
 L’application doit pouvoir localisé de manière simple l’utilisateur avec la géolocalisation de l’appareil
  
 ## Utilisation de l'API
- 
-* GET localisation
-* POST localisation
+
+* POST geolocation
 * GET parkings
-* POST parkings/:id/itinerary
  
 ## Librairies
  
-### API Google maps
-* Distance Matrix API
-* Geolocation API
+* geolib
+* expo-location
  
 ## Impact sur la DB
  
