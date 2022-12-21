@@ -3,18 +3,15 @@
 Son importance est de 6/10 car ce n’est pas indispensable à l’application. Cela aiderai juste au niveau pratique et à un gain de temps pour l’utilisateur.
 
 ## DESCRIPTION : 
-Lorsque je suis sur la page d’accueil, je peux cliquer sur le bouton « filtre » qui me donne comme proposition -> masquer les parkings complet. 
-Grace à ce filtre seulement les parkings ou il reste des places libre seront affichés.
+Lorsque je suis sur la page d’accueil, je peux cliquer sur la bar de recherche. 
+Grace à celle-ci seulement les parkings que je désires voir s'afficheront.
 
 ## MAQUETTES D’ECRAN :
 
-![image](https://user-images.githubusercontent.com/99193770/193518762-069dcf5b-680b-4a54-9eca-069c24e13d10.png)
+
+<img width="400" alt="etape1" src="https://user-images.githubusercontent.com/99193770/208913948-2b7cd899-00da-483d-982d-a859339a1fa9.png"><br>
 
  
-## ACCEPTATION : 
-
-Etant donné que l’utilisateur veut se garer dans un parking où il reste de la place. 
-Pour ce faire il se rend sur le bouton filtre et peut ainsi voir que ceux ou il reste des places libres.
 
 ## TACHES TECHNIQUES :
--	Mettre en place un bouton filtre avec comme choix -> masquer les parkings complet 
+-	Mettre en place une bar de recherche.
